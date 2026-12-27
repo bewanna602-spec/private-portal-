@@ -1,0 +1,3237 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <title>Zhaap Food Restaurant — রেস্তোরাঁ পার্টনার অ্যান্ড্রয়েড অ্যাপ</title>
+  <meta name="description" content="Zhaap Food-এর অফিশিয়াল রেস্তোরাঁ পার্টনার অ্যাপ—Zhaap Food Restaurant সরাসরি APK ডাউনলোড করুন এবং আপনার রেস্তোরাঁর মেনু ও অর্ডার সহজেই পরিচালনা করুন।" />
+  <meta name="theme-color" content="#081020" />
+  <meta property="og:title" content="Zhaap Food Restaurant — অফিশিয়াল অ্যান্ড্রয়েড অ্যাপ" />
+  <meta property="og:description" content="রেস্তোরাঁর মেনু পরিচালনা, অর্ডার গ্রহণ এবং দ্রুত সার্ভিসের জন্য Zhaap Food Restaurant অ্যান্ড্রয়েড অ্যাপ সরাসরি APK ডাউনলোড করুন।" />
+  <meta property="og:type" content="website" />
+
+  <!-- STRICT FAVICON CONFIGURATION -->
+  <link rel="icon" type="image/png" href="./Fivecone.png" />
+  <link rel="apple-touch-icon" href="./Fivecone.png" />
+
+  <!-- Fonts: Outfit + Hind Siliguri & Noto Sans Bengali -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@400;500;600;700;800&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <style>
+    /* ==========================================================================
+       Zhaap Food Restaurant — Crystal Glassmorphism & 60fps Zero-Lag System
+       ========================================================================== */
+    :root {
+      --bg-base: #070d1c;
+      --bg-mid: #0c1730;
+      --bg-deep: #050914;
+
+      --glass-fill: linear-gradient(135deg, rgba(255, 255, 255, 0.16) 0%, rgba(255, 255, 255, 0.055) 48%, rgba(255, 255, 255, 0.115) 100%);
+      --glass-fill-elevated: linear-gradient(140deg, rgba(255, 255, 255, 0.22) 0%, rgba(255, 255, 255, 0.07) 50%, rgba(255, 255, 255, 0.14) 100%);
+      --glass-fill-hover: linear-gradient(135deg, rgba(255, 255, 255, 0.24) 0%, rgba(255, 255, 255, 0.09) 50%, rgba(255, 255, 255, 0.17) 100%);
+      --glass-fill-inner: linear-gradient(135deg, rgba(255, 255, 255, 0.13) 0%, rgba(255, 255, 255, 0.045) 100%);
+
+      --glass-blur: blur(16px) saturate(185%) brightness(1.06);
+      --glass-blur-nav: blur(18px) saturate(190%) brightness(1.05);
+
+      --glass-border: 1px solid rgba(255, 255, 255, 0.26);
+      --glass-border-top: rgba(255, 255, 255, 0.5);
+      --glass-border-left: rgba(255, 255, 255, 0.35);
+      --glass-inset:
+        inset 0 1.5px 1px rgba(255, 255, 255, 0.45),
+        inset 1px 0 1px rgba(255, 255, 255, 0.22),
+        inset 0 -1px 1px rgba(255, 255, 255, 0.09);
+      --glass-shadow: 0 22px 50px -12px rgba(2, 6, 20, 0.56), 0 4px 18px rgba(2, 6, 20, 0.28);
+      --glass-shadow-hover: 0 28px 60px -10px rgba(2, 6, 20, 0.68), 0 0 30px rgba(56, 189, 248, 0.16);
+
+      --accent-primary: #38bdf8;
+      --accent-secondary: #a78bfa;
+      --accent-warm: #ff7a59;
+
+      --text-primary: #ffffff;
+      --text-secondary: rgba(235, 242, 252, 0.87);
+      --text-muted: rgba(203, 213, 225, 0.72);
+
+      --radius-sm: 15px;
+      --radius-md: 24px;
+      --radius-lg: 32px;
+      --radius-xl: 38px;
+      --radius-pill: 999px;
+      --container-max: 1200px;
+      --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+      background-color: var(--bg-base);
+      color: var(--text-primary);
+      overflow-x: clip;
+    }
+
+    body {
+      font-family: 'Outfit', 'Hind Siliguri', 'Noto Sans Bengali', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: linear-gradient(155deg, #091229 0%, #0d1936 42%, #070d1d 100%);
+      color: var(--text-primary);
+      line-height: 1.7;
+      min-height: 100vh;
+      overflow-x: clip;
+      -webkit-font-smoothing: antialiased;
+      position: relative;
+    }
+
+    body.is-maintenance {
+      overflow: hidden;
+    }
+
+    h1, h2, h3, h4, .brand-name {
+      font-family: 'Outfit', 'Noto Sans Bengali', 'Hind Siliguri', sans-serif;
+      line-height: 1.28;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font-family: inherit;
+      cursor: pointer;
+      border: none;
+      background: none;
+      color: inherit;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--accent-primary);
+      outline-offset: 3px;
+    }
+
+    /* ==========================================================================
+       ZERO-LAG LUMINOUS AMBIENT BACKGROUND
+       ========================================================================== */
+    .ambient-canvas {
+      position: fixed;
+      inset: 0;
+      z-index: -2;
+      pointer-events: none;
+      overflow: hidden;
+      background:
+        radial-gradient(620px circle at 12% 14%, rgba(56, 189, 248, 0.34) 0%, rgba(56, 189, 248, 0.1) 40%, transparent 72%),
+        radial-gradient(680px circle at 88% 18%, rgba(167, 139, 250, 0.32) 0%, rgba(167, 139, 250, 0.09) 42%, transparent 74%),
+        radial-gradient(640px circle at 24% 58%, rgba(255, 114, 76, 0.24) 0%, rgba(255, 114, 76, 0.07) 42%, transparent 74%),
+        radial-gradient(640px circle at 82% 84%, rgba(45, 212, 191, 0.28) 0%, rgba(45, 212, 191, 0.08) 40%, transparent 72%),
+        radial-gradient(560px circle at 50% 42%, rgba(56, 189, 248, 0.16) 0%, transparent 70%);
+      transform: translateZ(0);
+    }
+
+    .ambient-prism {
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      pointer-events: none;
+      background-image: radial-gradient(rgba(255, 255, 255, 0.06) 1px, transparent 1px);
+      background-size: 36px 36px;
+      opacity: 0.45;
+    }
+
+    /* ==========================================================================
+       CRYSTAL GLASS PRIMITIVES
+       ========================================================================== */
+    .glass-panel {
+      background: var(--glass-fill);
+      backdrop-filter: var(--glass-blur);
+      -webkit-backdrop-filter: var(--glass-blur);
+      border: var(--glass-border);
+      border-top-color: var(--glass-border-top);
+      border-left-color: var(--glass-border-left);
+      box-shadow: var(--glass-inset), var(--glass-shadow);
+      position: relative;
+      overflow: hidden;
+      transition: transform 0.32s var(--ease-out), border-color 0.32s ease, box-shadow 0.32s ease;
+    }
+
+    .glass-panel::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(128deg, rgba(255, 255, 255, 0.22) 0%, rgba(255, 255, 255, 0.05) 28%, rgba(255, 255, 255, 0) 56%, rgba(255, 255, 255, 0.08) 100%);
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .glass-panel > * {
+      position: relative;
+      z-index: 1;
+    }
+
+    .glass-subpanel {
+      background: var(--glass-fill-inner);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      border-top-color: rgba(255, 255, 255, 0.42);
+      border-left-color: rgba(255, 255, 255, 0.3);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.36), 0 10px 26px rgba(2, 6, 20, 0.24);
+      position: relative;
+      overflow: hidden;
+    }
+
+    @media (hover: hover) {
+      .glass-hover:hover {
+        transform: translateY(-4px);
+        background: var(--glass-fill-hover);
+        border-color: rgba(255, 255, 255, 0.4);
+        border-top-color: rgba(255, 255, 255, 0.62);
+        box-shadow: var(--glass-inset), var(--glass-shadow-hover);
+      }
+    }
+
+    @supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+      .glass-panel,
+      .glass-nav,
+      .glass-btn,
+      .glass-pill,
+      .mobile-drawer,
+      .glass-toast,
+      .maintenance-card {
+        background: rgba(16, 26, 50, 0.94) !important;
+      }
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--container-max);
+      margin: 0 auto;
+      padding: 0 22px;
+    }
+
+    section {
+      padding: 94px 0;
+      position: relative;
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 720px;
+      margin: 0 auto 50px;
+    }
+
+    .glass-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      padding: 8px 18px;
+      border-radius: var(--radius-pill);
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.16), rgba(255, 255, 255, 0.06));
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      border-top-color: rgba(255, 255, 255, 0.48);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.38), 0 8px 22px rgba(2, 6, 20, 0.26);
+      font-size: 0.86rem;
+      font-weight: 600;
+      color: #ffffff;
+      margin-bottom: 18px;
+    }
+
+    .glass-pill i {
+      color: var(--accent-primary);
+      font-size: 0.9rem;
+    }
+
+    .section-title {
+      font-size: clamp(1.9rem, 3.8vw, 2.95rem);
+      font-weight: 700;
+      margin-bottom: 14px;
+      padding: 0.05em 0;
+      background: linear-gradient(180deg, #ffffff 20%, rgba(226, 232, 240, 0.86) 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .section-subtitle {
+      font-size: clamp(0.96rem, 1.3vw, 1.08rem);
+      color: var(--text-secondary);
+      line-height: 1.75;
+    }
+
+    /* ==========================================================================
+       CRYSTAL GLASS BUTTONS
+       ========================================================================== */
+    .glass-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 13px 24px;
+      min-height: 48px;
+      border-radius: var(--radius-pill);
+      font-weight: 600;
+      font-size: 0.96rem;
+      position: relative;
+      overflow: hidden;
+      transition: transform 0.24s var(--ease-out), box-shadow 0.25s ease, background 0.25s ease, border-color 0.25s ease, opacity 0.25s ease;
+      user-select: none;
+    }
+
+    .glass-btn::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: -120%;
+      width: 75%;
+      height: 100%;
+      background: linear-gradient(105deg, transparent 20%, rgba(255, 255, 255, 0.36) 50%, transparent 80%);
+      transform: skewX(-18deg);
+      transition: left 0.65s var(--ease-out);
+      pointer-events: none;
+    }
+
+    .glass-btn:hover::before {
+      left: 140%;
+    }
+
+    .glass-btn-restaurant {
+      background: linear-gradient(135deg, rgba(56, 189, 248, 0.44) 0%, rgba(167, 139, 250, 0.34) 100%);
+      backdrop-filter: blur(12px) saturate(170%);
+      -webkit-backdrop-filter: blur(12px) saturate(170%);
+      border: 1px solid rgba(255, 255, 255, 0.4);
+      border-top-color: rgba(255, 255, 255, 0.64);
+      box-shadow:
+        inset 0 1.5px 1px rgba(255, 255, 255, 0.52),
+        0 14px 32px -6px rgba(56, 189, 248, 0.34),
+        0 6px 20px rgba(2, 6, 20, 0.42);
+      color: #ffffff;
+    }
+
+    .glass-btn-restaurant:hover {
+      background: linear-gradient(135deg, rgba(56, 189, 248, 0.58) 0%, rgba(167, 139, 250, 0.44) 100%);
+      border-color: rgba(255, 255, 255, 0.58);
+      transform: translateY(-2px);
+      box-shadow:
+        inset 0 1.5px 2px rgba(255, 255, 255, 0.64),
+        0 18px 38px -6px rgba(56, 189, 248, 0.46),
+        0 0 24px rgba(167, 139, 250, 0.26);
+    }
+
+    .glass-btn:active {
+      transform: scale(0.96);
+    }
+
+    .glass-btn-secondary {
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.14), rgba(255, 255, 255, 0.06));
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.26);
+      border-top-color: rgba(255, 255, 255, 0.44);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.32), 0 10px 24px rgba(2, 6, 20, 0.32);
+      color: #ffffff;
+    }
+
+    .glass-btn-secondary:hover {
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.22), rgba(255, 255, 255, 0.1));
+      transform: translateY(-2px);
+    }
+
+    .glass-btn.is-downloading {
+      pointer-events: none;
+      opacity: 0.92;
+    }
+
+    .glass-btn.is-paused {
+      background: rgba(255, 255, 255, 0.08) !important;
+      border-color: rgba(255, 255, 255, 0.2) !important;
+      color: var(--text-muted) !important;
+      box-shadow: none !important;
+    }
+
+    /* ==========================================================================
+       PRELOADER & MAINTENANCE OVERLAY
+       ========================================================================== */
+    .app-loader {
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: rgba(6, 11, 24, 0.92);
+      transition: opacity 0.4s ease, visibility 0.4s ease;
+    }
+
+    .app-loader.is-hidden {
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+    }
+
+    .loader-glass-core {
+      padding: 26px 38px;
+      border-radius: var(--radius-lg);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 14px;
+      background: var(--glass-fill-elevated);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      box-shadow: var(--glass-inset), var(--glass-shadow);
+    }
+
+    .loader-logo-wrap {
+      width: 56px;
+      height: 56px;
+      border-radius: 17px;
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.22), rgba(255, 255, 255, 0.08));
+      border: 1px solid rgba(255, 255, 255, 0.36);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.46);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 4px;
+      overflow: hidden;
+    }
+
+    .loader-logo-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      border-radius: 12px;
+    }
+
+    .loader-spinner {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      border: 2.5px solid rgba(255, 255, 255, 0.16);
+      border-top-color: var(--accent-primary);
+      border-right-color: var(--accent-secondary);
+      animation: spinLoader 0.85s linear infinite;
+    }
+
+    .loader-label {
+      font-family: 'Outfit', sans-serif;
+      font-weight: 700;
+      font-size: 1.05rem;
+      color: #ffffff;
+    }
+
+    @keyframes spinLoader {
+      to { transform: rotate(360deg); }
+    }
+
+    .maintenance-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 9995;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      background: rgba(5, 10, 22, 0.86);
+      backdrop-filter: blur(20px) saturate(160%);
+      -webkit-backdrop-filter: blur(20px) saturate(160%);
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transition: opacity 0.35s ease, visibility 0.35s ease;
+    }
+
+    .maintenance-overlay.is-active {
+      opacity: 1;
+      visibility: visible;
+      pointer-events: auto;
+    }
+
+    .maintenance-card {
+      max-width: 520px;
+      width: 100%;
+      padding: 40px 28px;
+      border-radius: var(--radius-xl);
+      text-align: center;
+      background: var(--glass-fill-elevated);
+      border: 1px solid rgba(255, 255, 255, 0.32);
+      border-top-color: rgba(255, 255, 255, 0.56);
+      box-shadow: var(--glass-inset), 0 32px 72px rgba(0, 0, 0, 0.72);
+    }
+
+    .maintenance-icon-ring {
+      width: 78px;
+      height: 78px;
+      margin: 0 auto 20px;
+      border-radius: 24px;
+      background: linear-gradient(135deg, rgba(56, 189, 248, 0.32), rgba(167, 139, 250, 0.24));
+      border: 1px solid rgba(255, 255, 255, 0.38);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.45);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 8px;
+    }
+
+    .maintenance-icon-ring img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      border-radius: 16px;
+    }
+
+    .maintenance-title {
+      font-size: clamp(1.45rem, 3.2vw, 1.95rem);
+      font-weight: 700;
+      color: #ffffff;
+      margin-bottom: 12px;
+    }
+
+    .maintenance-msg {
+      font-size: 1rem;
+      color: var(--text-secondary);
+      line-height: 1.7;
+    }
+
+    /* ==========================================================================
+       LIVE ANNOUNCEMENT BAR
+       ========================================================================== */
+    .live-notice-wrap {
+      position: fixed;
+      top: calc(78px + env(safe-area-inset-top, 0px));
+      left: 0;
+      right: 0;
+      z-index: 980;
+      padding: 0 16px;
+      pointer-events: none;
+      display: none;
+    }
+
+    .live-notice-wrap.is-visible {
+      display: block;
+    }
+
+    .live-notice-pill {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 10px 16px;
+      border-radius: var(--radius-pill);
+      background: linear-gradient(135deg, rgba(56, 189, 248, 0.28), rgba(167, 139, 250, 0.24));
+      backdrop-filter: blur(16px) saturate(180%);
+      -webkit-backdrop-filter: blur(16px) saturate(180%);
+      border: 1px solid rgba(255, 255, 255, 0.36);
+      border-top-color: rgba(255, 255, 255, 0.56);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.4), 0 14px 32px rgba(2, 6, 20, 0.45);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      pointer-events: auto;
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: #ffffff;
+    }
+
+    .live-notice-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .live-notice-left i {
+      color: #7dd3fc;
+      flex-shrink: 0;
+    }
+
+    .live-notice-close {
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.14);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #ffffff;
+      font-size: 0.8rem;
+      flex-shrink: 0;
+    }
+
+    /* ==========================================================================
+       SECTION A: FLOATING CRYSTAL GLASS NAVIGATION
+       ========================================================================== */
+    .glass-nav-wrap {
+      position: fixed;
+      top: calc(14px + env(safe-area-inset-top, 0px));
+      left: 0;
+      right: 0;
+      z-index: 1000;
+      padding: 0 16px;
+      pointer-events: none;
+    }
+
+    .glass-nav {
+      max-width: var(--container-max);
+      margin: 0 auto;
+      padding: 8px 12px 8px 16px;
+      border-radius: var(--radius-pill);
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.16) 0%, rgba(255, 255, 255, 0.06) 100%);
+      backdrop-filter: var(--glass-blur-nav);
+      -webkit-backdrop-filter: var(--glass-blur-nav);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      border-top-color: rgba(255, 255, 255, 0.5);
+      box-shadow: var(--glass-inset), 0 16px 38px rgba(2, 6, 20, 0.45);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      pointer-events: auto;
+      transition: background 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .glass-nav.scrolled {
+      background: linear-gradient(135deg, rgba(16, 28, 56, 0.72) 0%, rgba(12, 20, 42, 0.58) 100%);
+      box-shadow: var(--glass-inset), 0 20px 44px rgba(2, 6, 20, 0.62);
+    }
+
+    .brand-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 11px;
+      flex-shrink: 0;
+    }
+
+    .brand-icon-glass {
+      width: 40px;
+      height: 40px;
+      border-radius: 13px;
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.24), rgba(255, 255, 255, 0.08));
+      border: 1px solid rgba(255, 255, 255, 0.38);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.48);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      padding: 3px;
+    }
+
+    .brand-icon-glass img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      border-radius: 9px;
+    }
+
+    .brand-icon-fallback {
+      display: none;
+      color: var(--accent-primary);
+      font-size: 1.05rem;
+    }
+
+    .brand-name {
+      font-family: 'Outfit', sans-serif;
+      font-size: 1.24rem;
+      font-weight: 700;
+      color: #ffffff;
+    }
+
+    .brand-name span {
+      color: var(--accent-primary);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      list-style: none;
+    }
+
+    .nav-link {
+      padding: 8px 16px;
+      border-radius: var(--radius-pill);
+      font-size: 0.94rem;
+      font-weight: 500;
+      color: var(--text-secondary);
+      transition: background 0.25s ease, color 0.25s ease;
+    }
+
+    .nav-link:hover {
+      color: #ffffff;
+      background: rgba(255, 255, 255, 0.12);
+    }
+
+    .nav-link.active {
+      color: #ffffff;
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.22), rgba(255, 255, 255, 0.1));
+      border: 1px solid rgba(255, 255, 255, 0.26);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.34);
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .nav-apk-btn {
+      padding: 9px 18px;
+      min-height: 40px;
+      font-size: 0.88rem;
+    }
+
+    .mobile-apk-mini {
+      display: none;
+      padding: 8px 13px;
+      min-height: 38px;
+      font-size: 0.84rem;
+      gap: 6px;
+    }
+
+    .mobile-menu-btn {
+      display: none;
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.18), rgba(255, 255, 255, 0.07));
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.34);
+      align-items: center;
+      justify-content: center;
+      font-size: 1.05rem;
+      color: #ffffff;
+    }
+
+    /* Mobile Glass Drawer */
+    .mobile-drawer {
+      position: fixed;
+      top: calc(76px + env(safe-area-inset-top, 0px));
+      left: 16px;
+      right: 16px;
+      z-index: 999;
+      border-radius: var(--radius-lg);
+      padding: 16px;
+      background: linear-gradient(145deg, rgba(18, 30, 62, 0.9), rgba(10, 18, 38, 0.86));
+      backdrop-filter: var(--glass-blur-nav);
+      -webkit-backdrop-filter: var(--glass-blur-nav);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      border-top-color: rgba(255, 255, 255, 0.48);
+      box-shadow: var(--glass-inset), 0 26px 56px rgba(0, 0, 0, 0.72);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      opacity: 0;
+      transform: translateY(-12px) scale(0.98);
+      visibility: hidden;
+      pointer-events: none;
+      transition: opacity 0.25s ease, transform 0.28s var(--ease-out), visibility 0.25s;
+    }
+
+    .mobile-drawer.is-open {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+      visibility: visible;
+      pointer-events: auto;
+    }
+
+    .mobile-nav-link {
+      padding: 12px 16px;
+      min-height: 44px;
+      border-radius: var(--radius-sm);
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      font-weight: 500;
+      font-size: 0.96rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .mobile-nav-link.active {
+      background: rgba(255, 255, 255, 0.16);
+      border-color: rgba(255, 255, 255, 0.28);
+    }
+
+    .drawer-apps-label {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      margin-top: 6px;
+      margin-bottom: 2px;
+      padding-left: 4px;
+    }
+
+    .drawer-app-btn {
+      width: 100%;
+      padding: 10px 14px;
+      border-radius: var(--radius-sm);
+      background: rgba(255, 255, 255, 0.09);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: #ffffff;
+    }
+
+    .drawer-app-btn.is-paused {
+      opacity: 0.58;
+    }
+
+    .drawer-app-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .drawer-app-logo {
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      background: rgba(255, 255, 255, 0.14);
+      padding: 2px;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .drawer-app-logo img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      border-radius: 6px;
+    }
+
+    /* ==========================================================================
+       SECTION B: CINEMATIC HERO SECTION + RESTAURANT APP DOWNLOAD BUTTON
+       ========================================================================== */
+    .hero-section {
+      padding: 144px 0 88px;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.08fr 0.92fr;
+      gap: 44px;
+      align-items: center;
+    }
+
+    .hero-content-card {
+      padding: 38px;
+      border-radius: var(--radius-xl);
+      background: var(--glass-fill-elevated);
+    }
+
+    .hero-headline {
+      font-family: 'Outfit', sans-serif;
+      font-size: clamp(2.2rem, 4.4vw, 3.65rem);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      line-height: 1.08;
+      margin-bottom: 14px;
+      color: #ffffff;
+    }
+
+    .hero-headline .gradient-word {
+      background: linear-gradient(125deg, #ffffff 12%, #7dd3fc 54%, #c4b5fd 95%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .hero-tagline {
+      font-size: clamp(1.08rem, 1.7vw, 1.32rem);
+      font-weight: 600;
+      line-height: 1.5;
+      color: #ffffff;
+      margin-bottom: 12px;
+    }
+
+    .hero-description {
+      font-size: 1rem;
+      color: var(--text-secondary);
+      margin-bottom: 24px;
+      max-width: 550px;
+    }
+
+    .hero-apps-dock {
+      display: flex;
+      flex-direction: column;
+      gap: 11px;
+      margin-bottom: 22px;
+    }
+
+    .hero-app-row {
+      padding: 14px 16px;
+      border-radius: var(--radius-md);
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.16), rgba(255, 255, 255, 0.06));
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      border-top-color: rgba(255, 255, 255, 0.48);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.36), 0 12px 28px rgba(2, 6, 20, 0.3);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      transition: transform 0.25s var(--ease-out), background 0.25s ease, border-color 0.25s ease;
+    }
+
+    @media (hover: hover) {
+      .hero-app-row:hover {
+        transform: translateY(-2px);
+        background: linear-gradient(135deg, rgba(255, 255, 255, 0.22), rgba(255, 255, 255, 0.09));
+        border-color: rgba(255, 255, 255, 0.44);
+      }
+    }
+
+    .hero-app-identity {
+      display: flex;
+      align-items: center;
+      gap: 13px;
+      min-width: 0;
+    }
+
+    .app-logo-frame {
+      width: 52px;
+      height: 52px;
+      border-radius: 15px;
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.24), rgba(255, 255, 255, 0.08));
+      border: 1px solid rgba(255, 255, 255, 0.38);
+      border-top-color: rgba(255, 255, 255, 0.6);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.48), 0 8px 18px rgba(2, 6, 20, 0.35);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 4px;
+      overflow: hidden;
+      flex-shrink: 0;
+    }
+
+    .app-logo-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      border-radius: 11px;
+    }
+
+    .hero-app-meta {
+      min-width: 0;
+    }
+
+    .hero-app-name-row {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      flex-wrap: wrap;
+      margin-bottom: 3px;
+    }
+
+    .hero-app-name {
+      font-family: 'Outfit', sans-serif;
+      font-size: 1.06rem;
+      font-weight: 700;
+      color: #ffffff;
+      line-height: 1.2;
+    }
+
+    .app-ver-tag {
+      font-family: 'Outfit', sans-serif;
+      font-size: 0.72rem;
+      font-weight: 600;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      color: rgba(241, 245, 249, 0.9);
+    }
+
+    .hero-app-role {
+      font-size: 0.84rem;
+      color: var(--text-secondary);
+      line-height: 1.38;
+    }
+
+    .hero-row-dl-btn {
+      padding: 11px 20px;
+      min-height: 44px;
+      font-size: 0.9rem;
+      flex-shrink: 0;
+      white-space: nowrap;
+    }
+
+    .hero-secondary-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .hero-visual-stage {
+      position: relative;
+      min-height: 550px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .hero-food-backdrop {
+      position: absolute;
+      width: 82%;
+      height: 75%;
+      top: 7%;
+      right: 0;
+      border-radius: var(--radius-xl);
+      padding: 11px;
+      background: linear-gradient(140deg, rgba(255, 255, 255, 0.24), rgba(255, 255, 255, 0.06));
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      border-top-color: rgba(255, 255, 255, 0.52);
+      box-shadow: inset 0 1.5px 1px rgba(255, 255, 255, 0.4), var(--glass-shadow);
+      transform: rotate(3deg);
+      overflow: hidden;
+    }
+
+    .hero-food-backdrop-inner {
+      width: 100%;
+      height: 100%;
+      border-radius: 26px;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .hero-food-backdrop-inner img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      filter: brightness(0.84) contrast(1.06) saturate(1.12);
+    }
+
+    .hero-food-backdrop-inner::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(6, 10, 20, 0.08) 0%, rgba(6, 10, 20, 0.65) 100%);
+    }
+
+    .phone-3d-wrap {
+      position: relative;
+      z-index: 3;
+      width: 282px;
+    }
+
+    @media (min-width: 769px) {
+      .phone-3d-wrap {
+        animation: gentleFloat 5s ease-in-out infinite;
+      }
+      @keyframes gentleFloat {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-10px); }
+      }
+    }
+
+    .glass-phone-chassis {
+      width: 100%;
+      aspect-ratio: 9 / 18.8;
+      border-radius: 44px;
+      padding: 11px;
+      background: linear-gradient(145deg, rgba(255, 255, 255, 0.34) 0%, rgba(255, 255, 255, 0.09) 48%, rgba(255, 255, 255, 0.22) 100%);
+      border: 1.5px solid rgba(255, 255, 255, 0.44);
+      border-top-color: rgba(255, 255, 255, 0.72);
+      border-left-color: rgba(255, 255, 255, 0.56);
+      box-shadow:
+        inset 0 2px 3px rgba(255, 255, 255, 0.55),
+        inset 0 -2px 6px rgba(255, 255, 255, 0.14),
+        0 34px 72px -12px rgba(2, 6, 20, 0.8),
+        0 0 38px rgba(56, 189, 248, 0.18);
+      position: relative;
+    }
+
+    .phone-screen {
+      width: 100%;
+      height: 100%;
+      border-radius: 34px;
+      background: linear-gradient(175deg, #0d162e 0%, #081022 100%);
+      overflow: hidden;
+      position: relative;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .phone-notch {
+      width: 86px;
+      height: 22px;
+      border-radius: 0 0 14px 14px;
+      background: rgba(6, 10, 20, 0.92);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-top: none;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .phone-camera {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: radial-gradient(circle, #38bdf8 0%, #1e293b 75%);
+    }
+
+    .phone-screen-body {
+      flex: 1;
+      padding: 12px 14px 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .phone-topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-family: 'Outfit', sans-serif;
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: #ffffff;
+    }
+
+    .phone-brand-mini {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+    }
+
+    .phone-logo-badge {
+      width: 22px;
+      height: 22px;
+      border-radius: 7px;
+      background: rgba(255, 255, 255, 0.16);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 2px;
+      overflow: hidden;
+      flex-shrink: 0;
+    }
+
+    .phone-logo-badge img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      border-radius: 4px;
+    }
+
+    .phone-concept-badge {
+      font-family: 'Hind Siliguri', sans-serif;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: rgba(56, 189, 248, 0.2);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      font-size: 0.66rem;
+      font-weight: 600;
+      color: #e0f2fe;
+    }
+
+    .phone-dish-card {
+      border-radius: 20px;
+      overflow: hidden;
+      background: linear-gradient(145deg, rgba(255, 255, 255, 0.13), rgba(255, 255, 255, 0.05));
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.3);
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .phone-dish-photo {
+      height: 56%;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .phone-dish-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .phone-dish-photo::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, transparent 45%, rgba(8, 16, 34, 0.85) 100%);
+    }
+
+    .phone-dish-info {
+      padding: 11px 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      flex: 1;
+      justify-content: space-between;
+    }
+
+    .phone-dish-title {
+      font-family: 'Noto Sans Bengali', sans-serif;
+      font-size: 0.96rem;
+      font-weight: 700;
+      color: #ffffff;
+    }
+
+    .phone-dish-sub {
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      line-height: 1.48;
+    }
+
+    .phone-tags-row {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .phone-tag {
+      padding: 4px 9px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.11);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      font-size: 0.68rem;
+      color: #f1f5f9;
+    }
+
+    .phone-bottom-dock {
+      padding: 10px 14px;
+      border-radius: 16px;
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      display: flex;
+      align-items: center;
+      justify-content: space-around;
+      color: var(--text-muted);
+      font-size: 0.86rem;
+    }
+
+    .phone-bottom-dock i.active {
+      color: var(--accent-primary);
+    }
+
+    .floating-glass-card {
+      position: absolute;
+      z-index: 4;
+      padding: 13px 17px;
+      border-radius: var(--radius-md);
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.22), rgba(255, 255, 255, 0.08));
+      backdrop-filter: blur(14px) saturate(180%);
+      -webkit-backdrop-filter: blur(14px) saturate(180%);
+      border: 1px solid rgba(255, 255, 255, 0.34);
+      border-top-color: rgba(255, 255, 255, 0.56);
+      box-shadow: var(--glass-inset), 0 18px 40px rgba(2, 6, 20, 0.52);
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      max-width: 245px;
+    }
+
+    .floating-card-left {
+      left: -6px;
+      bottom: 62px;
+    }
+
+    .floating-card-right {
+      right: -4px;
+      top: 44px;
+    }
+
+    .floating-icon-orb {
+      width: 40px;
+      height: 40px;
+      border-radius: 13px;
+      background: linear-gradient(135deg, rgba(56, 189, 248, 0.38), rgba(167, 139, 250, 0.28));
+      border: 1px solid rgba(255, 255, 255, 0.38);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.45);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #ffffff;
+      font-size: 1rem;
+      flex-shrink: 0;
+    }
+
+    .floating-card-text strong {
+      display: block;
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: #ffffff;
+      margin-bottom: 1px;
+    }
+
+    .floating-card-text span {
+      display: block;
+      font-size: 0.78rem;
+      color: var(--text-secondary);
+      line-height: 1.38;
+    }
+
+    /* ==========================================================================
+       SECTION C: ABOUT Zhaap Food Restaurant
+       ========================================================================== */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 0.95fr 1.05fr;
+      gap: 32px;
+      align-items: stretch;
+    }
+
+    .about-photo-frame {
+      border-radius: var(--radius-xl);
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      min-height: 450px;
+      background: var(--glass-fill-elevated);
+      border: var(--glass-border);
+      border-top-color: var(--glass-border-top);
+      border-left-color: var(--glass-border-left);
+      box-shadow: var(--glass-inset), var(--glass-shadow);
+    }
+
+    .about-photo-inner {
+      flex: 1;
+      border-radius: 26px;
+      overflow: hidden;
+      position: relative;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+    }
+
+    .about-photo-inner img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.7s var(--ease-out);
+    }
+
+    @media (hover: hover) {
+      .about-photo-frame:hover .about-photo-inner img {
+        transform: scale(1.04);
+      }
+    }
+
+    .about-photo-caption {
+      position: absolute;
+      left: 14px;
+      right: 14px;
+      bottom: 14px;
+      padding: 15px 18px;
+      border-radius: var(--radius-md);
+      background: rgba(12, 20, 42, 0.62);
+      backdrop-filter: blur(14px) saturate(165%);
+      -webkit-backdrop-filter: blur(14px) saturate(165%);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      border-top-color: rgba(255, 255, 255, 0.46);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.34);
+    }
+
+    .about-photo-caption strong {
+      display: block;
+      font-size: 1.02rem;
+      color: #ffffff;
+      margin-bottom: 3px;
+    }
+
+    .about-photo-caption span {
+      font-size: 0.87rem;
+      color: var(--text-secondary);
+    }
+
+    .about-content-card {
+      border-radius: var(--radius-xl);
+      padding: 38px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 24px;
+      background: var(--glass-fill-elevated);
+    }
+
+    .about-heading {
+      font-size: clamp(1.62rem, 2.6vw, 2.2rem);
+      font-weight: 700;
+      margin-bottom: 14px;
+      color: #ffffff;
+    }
+
+    .about-copy {
+      color: var(--text-secondary);
+      font-size: 1.01rem;
+      margin-bottom: 12px;
+    }
+
+    .about-pillars {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 15px;
+    }
+
+    .about-pillar-card {
+      padding: 19px;
+      border-radius: var(--radius-md);
+      transition: transform 0.28s var(--ease-out), background 0.28s ease;
+    }
+
+    @media (hover: hover) {
+      .about-pillar-card:hover {
+        transform: translateY(-3px);
+        background: rgba(255, 255, 255, 0.13);
+      }
+    }
+
+    .about-pillar-icon {
+      width: 42px;
+      height: 42px;
+      border-radius: 13px;
+      background: linear-gradient(135deg, rgba(56, 189, 248, 0.28), rgba(167, 139, 250, 0.22));
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.35);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #ffffff;
+      font-size: 1rem;
+      margin-bottom: 11px;
+    }
+
+    .about-pillar-card h3 {
+      font-size: 1.06rem;
+      margin-bottom: 5px;
+      color: #ffffff;
+    }
+
+    .about-pillar-card p {
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+      line-height: 1.56;
+    }
+
+    /* ==========================================================================
+       SECTION D: APP SHOWCASE
+       ========================================================================== */
+    .showcase-stage {
+      border-radius: var(--radius-xl);
+      padding: 34px;
+      display: grid;
+      grid-template-columns: 0.88fr 1.12fr;
+      gap: 36px;
+      align-items: center;
+      background: var(--glass-fill-elevated);
+    }
+
+    .showcase-phone-col {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .showcase-device {
+      width: 274px;
+    }
+
+    .showcase-caption-note {
+      font-size: 0.82rem;
+      color: var(--text-secondary);
+      padding: 6px 15px;
+      border-radius: var(--radius-pill);
+      background: rgba(255, 255, 255, 0.09);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      text-align: center;
+    }
+
+    .showcase-gallery-col {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .showcase-frame-window {
+      border-radius: var(--radius-lg);
+      padding: 11px;
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.18), rgba(255, 255, 255, 0.06));
+      border: 1px solid rgba(255, 255, 255, 0.26);
+      border-top-color: rgba(255, 255, 255, 0.45);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.35), 0 18px 40px rgba(2, 6, 20, 0.42);
+      position: relative;
+      overflow: hidden;
+      touch-action: pan-y;
+    }
+
+    .showcase-media-box {
+      position: relative;
+      height: 312px;
+      border-radius: 20px;
+      overflow: hidden;
+    }
+
+    .showcase-media-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: opacity 0.3s ease, transform 0.45s var(--ease-out);
+    }
+
+    .showcase-media-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(6, 10, 20, 0.05) 0%, rgba(6, 10, 20, 0.82) 100%);
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      padding: 22px;
+    }
+
+    .showcase-slide-tag {
+      display: inline-flex;
+      align-self: flex-start;
+      padding: 5px 13px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.2);
+      border: 1px solid rgba(255, 255, 255, 0.34);
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: #ffffff;
+      margin-bottom: 8px;
+    }
+
+    .showcase-slide-title {
+      font-size: 1.44rem;
+      font-weight: 700;
+      color: #ffffff;
+      margin-bottom: 5px;
+    }
+
+    .showcase-slide-desc {
+      font-size: 0.94rem;
+      color: rgba(241, 245, 249, 0.9);
+      max-width: 490px;
+    }
+
+    .showcase-controls {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .showcase-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .showcase-tab-btn {
+      padding: 9px 15px;
+      min-height: 42px;
+      border-radius: var(--radius-pill);
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      font-size: 0.86rem;
+      font-weight: 500;
+      color: var(--text-secondary);
+      transition: background 0.25s ease, color 0.25s ease, border-color 0.25s ease;
+    }
+
+    .showcase-tab-btn:hover {
+      background: rgba(255, 255, 255, 0.16);
+      color: #ffffff;
+    }
+
+    .showcase-tab-btn.active {
+      background: linear-gradient(135deg, rgba(56, 189, 248, 0.34), rgba(167, 139, 250, 0.24));
+      border-color: rgba(255, 255, 255, 0.42);
+      color: #ffffff;
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.38);
+    }
+
+    .showcase-arrows {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .glass-icon-btn {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.18), rgba(255, 255, 255, 0.07));
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.34);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #ffffff;
+      transition: transform 0.22s ease, background 0.22s ease;
+    }
+
+    .glass-icon-btn:hover {
+      background: rgba(255, 255, 255, 0.25);
+      transform: translateY(-2px);
+    }
+
+    .glass-icon-btn:active {
+      transform: scale(0.92);
+    }
+
+    .mobile-swipe-hint {
+      display: none;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      font-size: 0.82rem;
+      color: var(--text-muted);
+    }
+
+    /* ==========================================================================
+       SECTION E: APP FEATURES SHOWCASE
+       ========================================================================== */
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 22px;
+    }
+
+    .feature-card {
+      border-radius: var(--radius-lg);
+      padding: 28px 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .feature-icon-glass {
+      width: 54px;
+      height: 54px;
+      border-radius: 17px;
+      background: linear-gradient(135deg, rgba(56, 189, 248, 0.34), rgba(167, 139, 250, 0.26));
+      border: 1px solid rgba(255, 255, 255, 0.34);
+      border-top-color: rgba(255, 255, 255, 0.54);
+      box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.45), 0 10px 24px rgba(2, 6, 20, 0.34);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.28rem;
+      color: #ffffff;
+      transition: transform 0.3s var(--ease-out);
+    }
+
+    @media (hover: hover) {
+      .feature-card:hover .feature-icon-glass {
+        transform: translateY(-3px) scale(1.06);
+      }
+    }
+
+    .feature-card h3 {
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: #ffffff;
+    }
+
+    .feature-card p {
+      font-size: 0.95rem;
+      color: var(--text-secondary);
+      line-height: 1.66;
+    }
+
+    /* ==========================================================================
+       SECTION F: FINAL RESTAURANT APP APK DOWNLOAD SECTION
+       ========================================================================== */
+    .download-section {
+      padding: 78px 0 calc(52px + env(safe-area-inset-bottom, 0px));
+    }
+
+    .download-glass-hero {
+      border-radius: 40px;
+      padding: 54px 36px 30px;
+      text-align: center;
+      background: var(--glass-fill-elevated);
+      position: relative;
+    }
+
+    .download-glow-ring {
+      position: absolute;
+      width: 520px;
+      height: 320px;
+      left: 50%;
+      top: 32%;
+      transform: translate(-50%, -50%);
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(56, 189, 248, 0.24) 0%, rgba(167, 139, 250, 0.2) 48%, transparent 74%);
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .download-title {
+      font-size: clamp(1.95rem, 4vw, 3rem);
+      font-weight: 800;
+      margin-bottom: 12px;
+      color: #ffffff;
+    }
+
+    .download-subtitle {
+      max-width: 640px;
+      margin: 0 auto 38px;
+      font-size: 1.04rem;
+      color: var(--text-secondary);
+    }
+
+    .download-apps-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      max-width: 450px;
+      margin: 0 auto 36px;
+      text-align: center;
+    }
+
+    .download-app-card {
+      padding: 34px 26px 28px;
+      border-radius: var(--radius-lg);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      background: linear-gradient(145deg, rgba(255, 255, 255, 0.16) 0%, rgba(255, 255, 255, 0.05) 100%);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      border-top-color: rgba(255, 255, 255, 0.52);
+      border-left-color: rgba(255, 255, 255, 0.36);
+      box-shadow: inset 0 1.5px 1px rgba(255, 255, 255, 0.42), 0 18px 42px rgba(2, 6, 20, 0.42);
+      transition: transform 0.28s var(--ease-out), border-color 0.28s ease, box-shadow 0.28s ease;
+    }
+
+    @media (hover: hover) {
+      .download-app-card:hover {
+        transform: translateY(-5px);
+        border-color: rgba(255, 255, 255, 0.46);
+        box-shadow: inset 0 1.5px 1px rgba(255, 255, 255, 0.54), 0 24px 52px rgba(2, 6, 20, 0.56);
+      }
+    }
+
+    .download-app-logo {
+      width: 86px;
+      height: 86px;
+      border-radius: 25px;
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.28), rgba(255, 255, 255, 0.08));
+      border: 1px solid rgba(255, 255, 255, 0.44);
+      border-top-color: rgba(255, 255, 255, 0.68);
+      box-shadow: inset 0 1.5px 1px rgba(255, 255, 255, 0.55), 0 16px 32px rgba(2, 6, 20, 0.45);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 6px;
+      overflow: hidden;
+    }
+
+    .download-app-logo img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      border-radius: 18px;
+    }
+
+    .download-role-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 13px;
+      border-radius: var(--radius-pill);
+      background: rgba(255, 255, 255, 0.11);
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--text-secondary);
+    }
+
+    .download-app-title {
+      font-family: 'Outfit', sans-serif;
+      font-size: 1.44rem;
+      font-weight: 800;
+      color: #ffffff;
+      line-height: 1.2;
+    }
+
+    .download-app-specs {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      justify-content: center;
+      font-family: 'Outfit', sans-serif;
+      font-size: 0.78rem;
+      color: var(--text-muted);
+    }
+
+    .download-spec-pill {
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      color: rgba(241, 245, 249, 0.88);
+    }
+
+    .download-app-desc {
+      font-size: 0.94rem;
+      color: var(--text-secondary);
+      line-height: 1.62;
+      flex: 1;
+    }
+
+    .download-card-btn {
+      width: 100%;
+      padding: 14px 20px;
+      min-height: 52px;
+      font-size: 0.98rem;
+      font-weight: 700;
+    }
+
+    .download-meta-pills {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      margin-bottom: 32px;
+    }
+
+    .download-meta-pill {
+      padding: 7px 15px;
+      border-radius: var(--radius-pill);
+      background: rgba(255, 255, 255, 0.09);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      font-size: 0.85rem;
+      color: var(--text-secondary);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .download-meta-pill i {
+      color: var(--accent-primary);
+    }
+
+    .download-bottom-bar {
+      padding-top: 22px;
+      border-top: 1px solid rgba(255, 255, 255, 0.16);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 0.88rem;
+      color: var(--text-muted);
+    }
+
+    /* ==========================================================================
+       GLASS TOAST NOTIFICATION
+       ========================================================================== */
+    .glass-toast {
+      position: fixed;
+      bottom: calc(20px + env(safe-area-inset-bottom, 0px));
+      right: 20px;
+      z-index: 9990;
+      max-width: 400px;
+      width: calc(100% - 32px);
+      padding: 16px 18px;
+      border-radius: var(--radius-md);
+      background: linear-gradient(145deg, rgba(16, 28, 56, 0.9), rgba(10, 18, 38, 0.86));
+      backdrop-filter: var(--glass-blur-nav);
+      -webkit-backdrop-filter: var(--glass-blur-nav);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      border-top-color: rgba(255, 255, 255, 0.48);
+      box-shadow: var(--glass-inset), 0 22px 48px rgba(0, 0, 0, 0.65);
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      transform: translateY(20px) scale(0.96);
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transition: transform 0.3s var(--ease-out), opacity 0.3s ease, visibility 0.3s;
+    }
+
+    .glass-toast.is-visible {
+      transform: translateY(0) scale(1);
+      opacity: 1;
+      visibility: visible;
+      pointer-events: auto;
+    }
+
+    .toast-icon {
+      width: 36px;
+      height: 36px;
+      border-radius: 11px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      background: rgba(56, 189, 248, 0.24);
+      border: 1px solid rgba(56, 189, 248, 0.45);
+      color: #7dd3fc;
+      font-size: 0.96rem;
+    }
+
+    .glass-toast.is-success .toast-icon {
+      background: rgba(52, 211, 153, 0.22);
+      border-color: rgba(52, 211, 153, 0.45);
+      color: #6ee7b7;
+    }
+
+    .toast-body {
+      flex: 1;
+    }
+
+    .toast-title {
+      font-weight: 700;
+      font-size: 0.95rem;
+      color: #ffffff;
+      margin-bottom: 3px;
+    }
+
+    .toast-message {
+      font-size: 0.85rem;
+      color: var(--text-secondary);
+      line-height: 1.5;
+    }
+
+    .toast-close {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.1);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--text-muted);
+      font-size: 0.85rem;
+      flex-shrink: 0;
+    }
+
+    @media (max-width: 1080px) {
+      .hero-grid { grid-template-columns: 1fr; gap: 38px; }
+      .hero-content-card { padding: 32px; }
+      .hero-visual-stage { min-height: 510px; }
+      .floating-card-left { left: 12px; }
+      .floating-card-right { right: 12px; }
+      .about-grid, .showcase-stage { grid-template-columns: 1fr; }
+      .features-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+
+    @media (max-width: 768px) {
+      :root {
+        --glass-blur: blur(11px) saturate(165%) brightness(1.06);
+        --glass-blur-nav: blur(12px) saturate(175%) brightness(1.05);
+      }
+
+      .container { padding: 0 16px; }
+      section { padding: 62px 0; }
+      .section-header { margin-bottom: 34px; }
+      .nav-links, .nav-apk-btn { display: none; }
+      .mobile-apk-mini, .mobile-menu-btn { display: inline-flex; }
+      .hero-section { padding: calc(96px + env(safe-area-inset-top, 0px)) 0 50px; min-height: auto; }
+      .hero-content-card { padding: 22px 16px; border-radius: var(--radius-lg); }
+      .hero-headline { font-size: clamp(2.05rem, 8.8vw, 2.65rem); }
+      .hero-tagline { font-size: 1.04rem; }
+      .hero-description { font-size: 0.95rem; margin-bottom: 20px; }
+      .hero-app-row { flex-direction: column; align-items: stretch; gap: 12px; padding: 14px; }
+      .hero-row-dl-btn, .hero-secondary-row .glass-btn { width: 100%; }
+      .hero-visual-stage { min-height: auto; flex-direction: column; gap: 14px; padding-top: 8px; }
+      .hero-food-backdrop { width: 96%; height: 280px; top: 16px; right: 2%; transform: rotate(2deg); }
+      .phone-3d-wrap { width: 242px; margin: 12px auto 4px; }
+      .floating-glass-card { position: relative; left: auto; right: auto; top: auto; bottom: auto; width: 100%; max-width: 100%; padding: 12px 15px; }
+      .about-photo-frame { min-height: 300px; padding: 10px; border-radius: var(--radius-lg); }
+      .about-photo-inner { border-radius: 20px; }
+      .about-photo-caption { left: 10px; right: 10px; bottom: 10px; padding: 12px 14px; }
+      .about-content-card { padding: 24px 18px; border-radius: var(--radius-lg); }
+      .about-pillars, .features-grid { grid-template-columns: 1fr; gap: 13px; }
+      .showcase-stage { padding: 20px 14px; border-radius: var(--radius-lg); gap: 24px; }
+      .showcase-device { width: 236px; }
+      .showcase-media-box { height: 242px; }
+      .showcase-media-overlay { padding: 16px; }
+      .showcase-slide-title { font-size: 1.22rem; }
+      .showcase-slide-desc { font-size: 0.87rem; }
+      .showcase-controls { flex-direction: column; align-items: stretch; }
+      .showcase-tabs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+      .showcase-tab-btn { text-align: center; padding: 9px 10px; font-size: 0.82rem; }
+      .showcase-arrows { justify-content: center; }
+      .mobile-swipe-hint { display: flex; }
+      .feature-card { padding: 22px 18px; border-radius: var(--radius-md); }
+      .download-section { padding: 58px 0 calc(40px + env(safe-area-inset-bottom, 0px)); }
+      .download-glass-hero { padding: 36px 16px 24px; border-radius: var(--radius-lg); }
+      .download-app-card { padding: 26px 18px 22px; }
+      .download-bottom-bar { justify-content: center; text-align: center; font-size: 0.82rem; }
+      .glass-toast { left: 14px; right: 14px; bottom: calc(14px + env(safe-area-inset-bottom, 0px)); width: auto; }
+    }
+
+    @media (max-width: 375px) {
+      .brand-name { font-size: 1.08rem; }
+      .mobile-apk-mini { padding: 7px 11px; font-size: 0.78rem; }
+      .phone-3d-wrap, .showcase-device { width: 222px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Preloader -->
+  <div class="app-loader" id="app-loader" aria-hidden="true">
+    <div class="loader-glass-core">
+      <div class="loader-logo-wrap">
+        <img src="https://cdn.jsdelivr.net/gh/ffbd98983-tech/Free-Image-Host@main/products/nf_1795851651703_68.webp" alt="Zhaap Food Restaurant অ্যাপ লোগো" class="brand-logo-img" />
+        <i class="fa-solid fa-store brand-icon-fallback" aria-hidden="true"></i>
+      </div>
+      <div class="loader-spinner"></div>
+      <div class="loader-label">Zhaap Food Restaurant</div>
+    </div>
+  </div>
+
+  <!-- Live Maintenance Mode Screen -->
+  <div class="maintenance-overlay" id="maintenance-overlay" role="alertdialog" aria-modal="true" aria-labelledby="maintenance-title">
+    <div class="maintenance-card">
+      <div class="maintenance-icon-ring">
+        <img src="https://cdn.jsdelivr.net/gh/ffbd98983-tech/Free-Image-Host@main/products/nf_1795851651703_68.webp" alt="Zhaap Food Restaurant অ্যাপ লোগো" class="brand-logo-img" />
+        <i class="fa-solid fa-store brand-icon-fallback" aria-hidden="true"></i>
+      </div>
+      <div class="glass-pill" style="margin-bottom: 14px;">
+        <i class="fa-solid fa-clock" aria-hidden="true"></i>
+        <span>Zhaap Food</span>
+      </div>
+      <h2 class="maintenance-title" id="maintenance-title">ওয়েবসাইটটি সাময়িকভাবে বন্ধ রয়েছে</h2>
+      <p class="maintenance-msg" id="maintenance-msg">
+        আমরা আরও ভালো সেবা দেওয়ার জন্য কাজ করছি। অনুগ্রহ করে কিছুক্ষণ পর আবার ভিজিট করুন।
+      </p>
+    </div>
+  </div>
+
+  <!-- Zero-Lag Luminous Ambient Background -->
+  <div class="ambient-canvas" aria-hidden="true"></div>
+  <div class="ambient-prism" aria-hidden="true"></div>
+
+  <!-- ========================================================================
+       SECTION A: CRYSTAL GLASS NAVIGATION
+       ======================================================================== -->
+  <header class="glass-nav-wrap">
+    <nav class="glass-nav" id="glass-nav" aria-label="প্রধান নেভিগেশন">
+      <a href="#hero" class="brand-link" aria-label="Zhaap Food Restaurant হোম">
+        <div class="brand-icon-glass">
+          <img src="https://cdn.jsdelivr.net/gh/ffbd98983-tech/Free-Image-Host@main/products/nf_1795851651703_68.webp" alt="Zhaap Food Restaurant অ্যাপ লোগো" class="brand-logo-img" />
+          <i class="fa-solid fa-store brand-icon-fallback" aria-hidden="true"></i>
+        </div>
+        <span class="brand-name">Zhaap <span>Food</span></span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#hero" class="nav-link active" data-section="hero">হোম</a></li>
+        <li><a href="#about" class="nav-link" data-section="about">পরিচিতি</a></li>
+        <li><a href="#showcase" class="nav-link" data-section="showcase">মেনু প্রদর্শনী</a></li>
+        <li><a href="#features" class="nav-link" data-section="features">সুবিধাসমূহ</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="#download" class="glass-btn glass-btn-restaurant nav-apk-btn" aria-label="Zhaap Food Restaurant অ্যাপ ডাউনলোড করুন">
+          <i class="fa-brands fa-android" aria-hidden="true"></i>
+          <span>অ্যাপ ডাউনলোড</span>
+        </a>
+        <a href="#download" class="glass-btn glass-btn-restaurant mobile-apk-mini" aria-label="ডাউনলোড">
+          <i class="fa-brands fa-android" aria-hidden="true"></i>
+          <span>ডাউনলোড</span>
+        </a>
+        <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-expanded="false" aria-controls="mobile-drawer" aria-label="মেনু খুলুন">
+          <i class="fa-solid fa-bars" aria-hidden="true"></i>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Live Announcement Pill -->
+  <div class="live-notice-wrap" id="live-notice-wrap">
+    <div class="live-notice-pill">
+      <span class="live-notice-left">
+        <i class="fa-solid fa-bullhorn" aria-hidden="true"></i>
+        <span id="live-notice-text">Zhaap Food Restaurant-এর নতুন সংস্করণ এখন ডাউনলোডের জন্য প্রস্তুত!</span>
+      </span>
+      <button type="button" class="live-notice-close" id="live-notice-close" aria-label="ঘোষণা বন্ধ করুন">
+        <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+      </button>
+    </div>
+  </div>
+
+  <!-- Mobile Drawer (Restaurant App Only) -->
+  <div class="mobile-drawer" id="mobile-drawer" role="dialog" aria-label="মোবাইল নেভিগেশন">
+    <a href="#hero" class="mobile-nav-link active" data-section="hero">
+      <span>হোম</span>
+      <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+    </a>
+    <a href="#about" class="mobile-nav-link" data-section="about">
+      <span>Zhaap Food Restaurant পরিচিতি</span>
+      <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+    </a>
+    <a href="#showcase" class="mobile-nav-link" data-section="showcase">
+      <span>মেনু প্রদর্শনী</span>
+      <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+    </a>
+    <a href="#features" class="mobile-nav-link" data-section="features">
+      <span>বিশেষ সুবিধাসমূহ</span>
+      <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+    </a>
+
+    <div class="drawer-apps-label">সরাসরি অ্যান্ড্রয়েড অ্যাপ ডাউনলোড</div>
+    <button type="button" class="drawer-app-btn js-apk-download" data-app="restaurant">
+      <span class="drawer-app-left">
+        <span class="drawer-app-logo">
+          <img src="https://cdn.jsdelivr.net/gh/ffbd98983-tech/Free-Image-Host@main/products/nf_1795851651703_68.webp" alt="Zhaap Food Restaurant লোগো" class="brand-logo-img" />
+          <i class="fa-solid fa-store brand-icon-fallback" aria-hidden="true"></i>
+        </span>
+        <span>Zhaap Food Restaurant</span>
+      </span>
+      <i class="fa-solid fa-download" aria-hidden="true"></i>
+    </button>
+  </div>
+
+  <main>
+    <!-- ======================================================================
+         SECTION B: CINEMATIC HERO SECTION + RESTAURANT APP DOWNLOAD BUTTON
+         ====================================================================== -->
+    <section class="hero-section" id="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="glass-panel glass-hover hero-content-card hero-reveal">
+            <div class="glass-pill">
+              <i class="fa-solid fa-store" aria-hidden="true"></i>
+              <span>রেস্তোরাঁ পার্টনারদের অফিশিয়াল অ্যান্ড্রয়েড অ্যাপ</span>
+            </div>
+
+            <h1 class="hero-headline">
+              Zhaap <span class="gradient-word">Food Restaurant</span>
+            </h1>
+
+            <p class="hero-tagline" id="hero-tagline">
+              আপনার রেস্তোরাঁর অর্ডার, মেনু ও ব্যবসা—সবকিছু সহজে পরিচালনা করুন এক অ্যাপেই।
+            </p>
+
+            <p class="hero-description">
+              প্রতিদিনের অনলাইন অর্ডার গ্রহণ, খাবারের তালিকা ও দাম আপডেট এবং কিচেন প্রস্তুতির গতি বাড়াতে নিচ থেকে সরাসরি Zhaap Food Restaurant অ্যাপটি ডাউনলোড করুন।
+            </p>
+
+            <!-- Restaurant App Direct APK Download Button -->
+            <div class="hero-apps-dock">
+              <div class="hero-app-row">
+                <div class="hero-app-identity">
+                  <div class="app-logo-frame">
+                    <img src="https://cdn.jsdelivr.net/gh/ffbd98983-tech/Free-Image-Host@main/products/nf_1795851651703_68.webp" alt="Zhaap Food Restaurant লোগো" class="brand-logo-img" />
+                    <i class="fa-solid fa-store brand-icon-fallback" aria-hidden="true"></i>
+                  </div>
+                  <div class="hero-app-meta">
+                    <div class="hero-app-name-row">
+                      <div class="hero-app-name">Zhaap Food Restaurant</div>
+                      <span class="app-ver-tag js-app-version" data-app="restaurant">v1.0.0</span>
+                    </div>
+                    <div class="hero-app-role js-app-note" data-app="restaurant">রেস্তোরাঁর জন্য • মেনু ও খাবারের তালিকা পরিচালনা</div>
+                  </div>
+                </div>
+                <button type="button" class="glass-btn glass-btn-restaurant hero-row-dl-btn js-apk-download" data-app="restaurant" aria-label="Zhaap Food Restaurant APK ডাউনলোড করুন">
+                  <i class="fa-brands fa-android" aria-hidden="true"></i>
+                  <span class="js-btn-label">ডাউনলোড APK</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="hero-secondary-row">
+              <a href="#showcase" class="glass-btn glass-btn-secondary">
+                <i class="fa-solid fa-utensils" aria-hidden="true"></i>
+                <span>মেনু প্রদর্শনী দেখুন</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Hero Right Visual Stage -->
+          <div class="hero-visual-stage hero-reveal">
+            <div class="hero-food-backdrop" aria-hidden="true">
+              <div class="hero-food-backdrop-inner">
+                <img
+                  src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=900&q=80"
+                  alt="রেস্তোরাঁর কিচেনে তৈরি তাজা ওভেন-বেকড পিজ্জা"
+                  decoding="async"
+                  class="js-food-img"
+                />
+              </div>
+            </div>
+
+            <div class="floating-glass-card floating-card-right">
+              <div class="floating-icon-orb">
+                <i class="fa-solid fa-bell" aria-hidden="true"></i>
+              </div>
+              <div class="floating-card-text">
+                <strong>তাৎক্ষণিক অর্ডার</strong>
+                <span>নতুন অর্ডার এলেই রিয়েল-টাইম অ্যালার্ট</span>
+              </div>
+            </div>
+
+            <div class="phone-3d-wrap">
+              <div class="glass-phone-chassis">
+                <div class="phone-screen">
+                  <div class="phone-notch" aria-hidden="true">
+                    <span class="phone-camera"></span>
+                  </div>
+                  <div class="phone-screen-body">
+                    <div class="phone-topbar">
+                      <span class="phone-brand-mini">
+                        <span class="phone-logo-badge">
+                          <img src="https://cdn.jsdelivr.net/gh/ffbd98983-tech/Free-Image-Host@main/products/nf_1795851651703_68.webp" alt="Zhaap Food Restaurant অ্যাপ লোগো" class="brand-logo-img" />
+                          <i class="fa-solid fa-store brand-icon-fallback" aria-hidden="true" style="font-size: 0.7rem;"></i>
+                        </span>
+                        <span>Restaurant</span>
+                      </span>
+                      <span class="phone-concept-badge">মেনু সক্রিয়</span>
+                    </div>
+
+                    <div class="phone-dish-card">
+                      <div class="phone-dish-photo">
+                        <img
+                          src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=680&q=80"
+                          alt="রেস্তোরাঁ মেনুতে সাজানো স্মোকড গ্রিল্ড বার্গার"
+                          decoding="async"
+                          class="js-food-img"
+                        />
+                      </div>
+                      <div class="phone-dish-info">
+                        <div>
+                          <div class="phone-dish-title">স্মোকড গ্রিল্ড বার্গার</div>
+                          <p class="phone-dish-sub">মেনুতে উপলব্ধ • গ্রাহকদের অর্ডারের জন্য প্রস্তুত ও সক্রিয়।</p>
+                        </div>
+                        <div class="phone-tags-row">
+                          <span class="phone-tag">স্টক চালু</span>
+                          <span class="phone-tag">জনপ্রিয় পদ</span>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="phone-bottom-dock" aria-hidden="true">
+                      <i class="fa-solid fa-store active"></i>
+                      <i class="fa-solid fa-receipt"></i>
+                      <i class="fa-solid fa-utensils"></i>
+                      <i class="fa-solid fa-chart-line"></i>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="floating-glass-card floating-card-left">
+              <div class="floating-icon-orb">
+                <i class="fa-brands fa-android" aria-hidden="true"></i>
+              </div>
+              <div class="floating-card-text">
+                <strong>সহজ রেস্তোরাঁ অ্যাপ</strong>
+                <span>সরাসরি অ্যান্ড্রয়েড APK</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SECTION C: ABOUT Zhaap Food Restaurant
+         ====================================================================== -->
+    <section id="about">
+      <div class="container">
+        <div class="section-header gs-reveal">
+          <div class="glass-pill">
+            <i class="fa-solid fa-sparkles" aria-hidden="true"></i>
+            <span>Zhaap Food Restaurant পরিচিতি</span>
+          </div>
+          <h2 class="section-title">আপনার রেস্তোরাঁর ডিজিটাল পরিচালনা, আরও সহজ ও গতিশীল</h2>
+          <p class="section-subtitle">
+            অনলাইন অর্ডার ম্যানেজমেন্ট থেকে শুরু করে প্রতিদিনের মেনু আপডেট—Zhaap Food Restaurant অ্যাপটি রেস্তোরাঁ পার্টনারদের জন্য তৈরি একটি সম্পূর্ণ স্মার্ট সমাধান।
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-photo-frame gs-reveal">
+            <div class="about-photo-inner">
+              <img
+                src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=900&q=80"
+                alt="সন্ধ্যার উষ্ণ আলোয় সাজানো আধুনিক রেস্তোরাঁর পরিবেশ"
+                loading="lazy"
+                decoding="async"
+                class="js-food-img"
+              />
+              <div class="about-photo-caption">
+                <strong>কিচেন থেকে গ্রাহকের হাতে—প্রতিটি অর্ডার থাকুক আপনার নিয়ন্ত্রণে</strong>
+                <span>মেনু সাজানো, অর্ডার গ্রহণ এবং স্টক আপডেট—সবই এখন এক ট্যাপেই সম্ভব।</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="glass-panel glass-hover about-content-card gs-reveal">
+            <div>
+              <h3 class="about-heading">রেস্তোরাঁ মালিক ও শেফদের জন্য এক নির্ভরযোগ্য পার্টনার অ্যাপ</h3>
+              <p class="about-copy">
+                ব্যস্ত সময়েও যেন কোনো অর্ডার মিস না হয়, সেজন্য Zhaap Food Restaurant অ্যাপে রয়েছে দ্রুত নোটিফিকেশন, পরিষ্কার অর্ডার তালিকা এবং রাইডার হ্যান্ডওভার ট্র্যাকিং সুবিধা।
+              </p>
+              <p class="about-copy">
+                পাশাপাশি আপনার রেস্তোরাঁর খাবারের ছবি, দাম ও স্টক অবস্থা যখন খুশি আপডেট করে ব্যবসা পরিচালনা করতে পারবেন অত্যন্ত স্বাচ্ছন্দ্যে।
+              </p>
+            </div>
+
+            <div class="about-pillars">
+              <div class="glass-subpanel about-pillar-card">
+                <div class="about-pillar-icon">
+                  <i class="fa-solid fa-receipt" aria-hidden="true"></i>
+                </div>
+                <h3>দ্রুত অর্ডার গ্রহণ</h3>
+                <p>নতুন অর্ডার এলেই তাৎক্ষণিক অ্যালার্ট পান এবং এক ক্লিকেই প্রস্তুতি শুরু করুন।</p>
+              </div>
+              <div class="glass-subpanel about-pillar-card">
+                <div class="about-pillar-icon">
+                  <i class="fa-solid fa-sliders" aria-hidden="true"></i>
+                </div>
+                <h3>মেনু ও দাম নিয়ন্ত্রণ</h3>
+                <p>যেকোনো সময় নতুন পদ যোগ করুন, দাম বদলান বা খাবারের স্টক চালু-বন্ধ রাখুন।</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SECTION D: RESTAURANT MENU SHOWCASE
+         ====================================================================== -->
+    <section id="showcase">
+      <div class="container">
+        <div class="section-header gs-reveal">
+          <div class="glass-pill">
+            <i class="fa-solid fa-bowl-rice" aria-hidden="true"></i>
+            <span>মেনু প্রদর্শনী</span>
+          </div>
+          <h2 class="section-title">আপনার রেস্তোরাঁর খাবারগুলো যেভাবে সুন্দরভাবে প্রদর্শিত হবে</h2>
+          <p class="section-subtitle">
+            গ্রাহকদের সামনে আপনার সেরা পদগুলো কতটা আকর্ষণীয়ভাবে সাজানো থাকে, তা নিচের স্লাইডগুলোতে ঘুরে দেখুন।
+          </p>
+        </div>
+
+        <div class="glass-panel showcase-stage gs-reveal">
+          <div class="showcase-phone-col">
+            <div class="showcase-device">
+              <div class="glass-phone-chassis">
+                <div class="phone-screen">
+                  <div class="phone-notch" aria-hidden="true">
+                    <span class="phone-camera"></span>
+                  </div>
+                  <div class="phone-screen-body">
+                    <div class="phone-topbar">
+                      <span class="phone-brand-mini">
+                        <span class="phone-logo-badge">
+                          <img src="https://cdn.jsdelivr.net/gh/ffbd98983-tech/Free-Image-Host@main/products/nf_1795851651703_68.webp" alt="Zhaap Food Restaurant অ্যাপ লোগো" class="brand-logo-img" />
+                          <i class="fa-solid fa-store brand-icon-fallback" aria-hidden="true" style="font-size: 0.7rem;"></i>
+                        </span>
+                        <span>Restaurant</span>
+                      </span>
+                      <span class="phone-concept-badge">মেনু কার্ড</span>
+                    </div>
+
+                    <div class="phone-dish-card">
+                      <div class="phone-dish-photo">
+                        <img
+                          id="showcase-phone-img"
+                          src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=680&q=80"
+                          alt="Zhaap Food Restaurant-এ সিগনেচার স্মোকড ব্রায়োশ বার্গার"
+                          loading="lazy"
+                          decoding="async"
+                          class="js-food-img"
+                        />
+                      </div>
+                      <div class="phone-dish-info">
+                        <div>
+                          <div class="phone-dish-title" id="showcase-phone-title">স্মোকড ব্রায়োশ বার্গার</div>
+                          <p class="phone-dish-sub" id="showcase-phone-sub">চার-গ্রিল্ড প্যাটি, ক্যারামেলাইজড পেঁয়াজ ও মেল্টেড চিজের দারুণ স্বাদ।</p>
+                        </div>
+                        <div class="phone-tags-row" id="showcase-phone-tags">
+                          <span class="phone-tag">সিগনেচার</span>
+                          <span class="phone-tag">স্টক চালু</span>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="phone-bottom-dock" aria-hidden="true">
+                      <i class="fa-solid fa-store active"></i>
+                      <i class="fa-solid fa-receipt"></i>
+                      <i class="fa-solid fa-utensils"></i>
+                      <i class="fa-solid fa-chart-line"></i>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <span class="showcase-caption-note">Zhaap Food Restaurant — মেনু প্রদর্শনী</span>
+          </div>
+
+          <div class="showcase-gallery-col">
+            <div class="showcase-frame-window" id="showcase-swipe-area">
+              <div class="showcase-media-box">
+                <img
+                  id="showcase-stage-img"
+                  src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=80"
+                  alt="Zhaap Food Restaurant প্রদর্শনীতে সিগনেচার গ্রিল্ড বার্গার"
+                  loading="lazy"
+                  decoding="async"
+                  class="js-food-img"
+                />
+                <div class="showcase-media-overlay">
+                  <span class="showcase-slide-tag" id="showcase-stage-tag">সিগনেচার পদ</span>
+                  <h3 class="showcase-slide-title" id="showcase-stage-title">স্মোকড গ্রিল্ড বার্গারের অতুলনীয় স্বাদ</h3>
+                  <p class="showcase-slide-desc" id="showcase-stage-desc">
+                    নরম বানের ভেতর রসালো প্যাটি, গলানো চিজ ও সতেজ উপাদানের নিখুঁত মেলবন্ধন—গ্রাহকের নজর কাড়ে মুহূর্তেই।
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="mobile-swipe-hint">
+              <i class="fa-solid fa-hand-pointer" aria-hidden="true"></i>
+              <span>ছবিতে বামে বা ডানে সোয়াইপ করুন</span>
+            </div>
+
+            <div class="showcase-controls">
+              <div class="showcase-tabs" role="tablist" aria-label="খাবারের বিভাগসমূহ">
+                <button type="button" class="showcase-tab-btn active" role="tab" aria-selected="true" data-slide="0">স্পেশাল বার্গার</button>
+                <button type="button" class="showcase-tab-btn" role="tab" aria-selected="false" data-slide="1">আর্টিসান পিজ্জা</button>
+                <button type="button" class="showcase-tab-btn" role="tab" aria-selected="false" data-slide="2">গ্রিল ও কাবাব</button>
+                <button type="button" class="showcase-tab-btn" role="tab" aria-selected="false" data-slide="3">ফ্রেশ বোল</button>
+              </div>
+
+              <div class="showcase-arrows">
+                <button type="button" class="glass-icon-btn" id="showcase-prev" aria-label="আগের খাবার দেখুন">
+                  <i class="fa-solid fa-arrow-left" aria-hidden="true"></i>
+                </button>
+                <button type="button" class="glass-icon-btn" id="showcase-next" aria-label="পরবর্তী খাবার দেখুন">
+                  <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SECTION E: RESTAURANT APP FEATURES SHOWCASE
+         ====================================================================== -->
+    <section id="features">
+      <div class="container">
+        <div class="section-header gs-reveal">
+          <div class="glass-pill">
+            <i class="fa-solid fa-star" aria-hidden="true"></i>
+            <span>অ্যাপের সুবিধাসমূহ</span>
+          </div>
+          <h2 class="section-title">Zhaap Food Restaurant কেন আপনার ব্যবসার সেরা সঙ্গী</h2>
+          <p class="section-subtitle">
+            অর্ডার গ্রহণ থেকে শুরু করে মেনু সাজানো ও ডেলিভারি সমন্বয়—রেস্তোরাঁর প্রতিটি কাজ সহজ করতেই আমাদের এই অ্যাপ।
+          </p>
+        </div>
+
+        <div class="features-grid">
+          <article class="glass-panel glass-hover feature-card gs-feature">
+            <div class="feature-icon-glass">
+              <i class="fa-solid fa-utensils" aria-hidden="true"></i>
+            </div>
+            <h3>সহজ মেনু ম্যানেজমেন্ট</h3>
+            <p>প্রতিটি খাবারের ছবি, বিবরণ ও দাম যুক্ত করুন এবং প্রয়োজন অনুযায়ী দ্রুত আপডেট করুন।</p>
+          </article>
+
+          <article class="glass-panel glass-hover feature-card gs-feature">
+            <div class="feature-icon-glass">
+              <i class="fa-solid fa-bell" aria-hidden="true"></i>
+            </div>
+            <h3>তাৎক্ষণিক অর্ডার অ্যালার্ট</h3>
+            <p>গ্রাহক অর্ডার করার সাথে সাথেই অ্যালার্ট পান, ফলে দ্রুত রান্না ও ডেলিভারি শুরু করা যায়।</p>
+          </article>
+
+          <article class="glass-panel glass-hover feature-card gs-feature">
+            <div class="feature-icon-glass">
+              <i class="fa-solid fa-toggle-on" aria-hidden="true"></i>
+            </div>
+            <h3>স্টক ও সময় নিয়ন্ত্রণ</h3>
+            <p>যেকোনো পদের স্টক শেষ হলে মুহূর্তেই তা অফ করে রাখুন এবং রেস্তোরাঁর খোলা-বন্ধের সময় ঠিক করুন।</p>
+          </article>
+
+          <article class="glass-panel glass-hover feature-card gs-feature">
+            <div class="feature-icon-glass">
+              <i class="fa-solid fa-chart-line" aria-hidden="true"></i>
+            </div>
+            <h3>বিক্রয় ও আয়ের হিসাব</h3>
+            <p>প্রতিদিনের অর্ডার সংখ্যা ও মোট বিক্রয়ের পরিষ্কার তথ্য দেখুন একটি সহজ ড্যাশবোর্ডেই।</p>
+          </article>
+
+          <article class="glass-panel glass-hover feature-card gs-feature">
+            <div class="feature-icon-glass">
+              <i class="fa-solid fa-bolt" aria-hidden="true"></i>
+            </div>
+            <h3>দ্রুত ও নির্ভরযোগ্য</h3>
+            <p>যেকোনো অ্যান্ড্রয়েড ফোনেই দ্রুত চালু হয় এবং ব্যস্ত সময়েও কোনো ল্যাগ ছাড়া কাজ করে।</p>
+          </article>
+
+          <article class="glass-panel glass-hover feature-card gs-feature">
+            <div class="feature-icon-glass">
+              <i class="fa-solid fa-store" aria-hidden="true"></i>
+            </div>
+            <h3>সহজ ও সাবলীল ড্যাশবোর্ড</h3>
+            <p>অপ্রয়োজনীয় জটিলতা ছাড়াই আপনার স্টাফ ও ম্যানেজাররা প্রথমবার থেকেই স্বাচ্ছন্দ্যে ব্যবহার করতে পারবেন।</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SECTION F: FINAL RESTAURANT APP APK DOWNLOAD SECTION
+         ====================================================================== -->
+    <section class="download-section" id="download">
+      <div class="container">
+        <div class="glass-panel download-glass-hero gs-reveal">
+          <div class="download-glow-ring" aria-hidden="true"></div>
+
+          <div class="glass-pill">
+            <i class="fa-brands fa-android" aria-hidden="true"></i>
+            <span>সরাসরি অ্যান্ড্রয়েড APK ডাউনলোড</span>
+          </div>
+
+          <h2 class="download-title">এখনই ডাউনলোড করুন Zhaap Food Restaurant</h2>
+          <p class="download-subtitle">
+            আপনার রেস্তোরাঁর অর্ডার পরিচালনা, স্পেশাল মেনু আপডেট এবং ব্যবসা বৃদ্ধির জন্য তৈরি Zhaap Food Restaurant অ্যান্ড্রয়েড অ্যাপ নিচ থেকে সরাসরি ডাউনলোড করুন।
+          </p>
+
+          <div class="download-apps-grid">
+            <!-- Restaurant App Only -->
+            <div class="download-app-card gs-download-card">
+              <div class="download-app-logo">
+                <img src="https://cdn.jsdelivr.net/gh/ffbd98983-tech/Free-Image-Host@main/products/nf_1795851651703_68.webp" alt="Zhaap Food Restaurant লোগো" class="brand-logo-img" />
+                <i class="fa-solid fa-store brand-icon-fallback" aria-hidden="true"></i>
+              </div>
+              <span class="download-role-badge">
+                <i class="fa-solid fa-store" aria-hidden="true"></i>
+                <span>রেস্তোরাঁর জন্য</span>
+              </span>
+              <h3 class="download-app-title">Zhaap Food Restaurant</h3>
+              <div class="download-app-specs">
+                <span class="download-spec-pill js-app-version" data-app="restaurant">v1.0.0</span>
+                <span class="download-spec-pill js-app-size" data-app="restaurant">21 MB</span>
+              </div>
+              <p class="download-app-desc">
+                আপনার রেস্তোরাঁর খাবারের তালিকা, স্পেশাল মেনু এবং প্রতিদিনের অর্ডার কার্যক্রম সহজভাবে পরিচালনার জন্য নির্মিত অ্যাপ।
+              </p>
+              <button type="button" class="glass-btn glass-btn-restaurant download-card-btn js-apk-download" data-app="restaurant" aria-label="Zhaap Food Restaurant APK ডাউনলোড করুন">
+                <i class="fa-brands fa-android" aria-hidden="true"></i>
+                <span class="js-btn-label">ডাউনলোড APK</span>
+                <i class="fa-solid fa-download" aria-hidden="true"></i>
+              </button>
+            </div>
+          </div>
+
+          <div class="download-meta-pills">
+            <span class="download-meta-pill">
+              <i class="fa-solid fa-file-arrow-down" aria-hidden="true"></i>
+              সরাসরি APK ফাইল
+            </span>
+            <span class="download-meta-pill">
+              <i class="fa-solid fa-mobile-screen-button" aria-hidden="true"></i>
+              সব অ্যান্ড্রয়েড ফোনে উপযোগী
+            </span>
+            <span class="download-meta-pill">
+              <i class="fa-solid fa-check-double" aria-hidden="true"></i>
+              দ্রুত ইনস্টলেশন
+            </span>
+          </div>
+
+          <div class="download-bottom-bar">
+            <span>&copy; <span id="current-year"></span> Zhaap Food। সর্বস্বত্ব সংরক্ষিত।</span>
+            <span>Zhaap Food Restaurant — অ্যান্ড্রয়েড অ্যাপ ও সরাসরি APK ডাউনলোড</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Glass Toast Notification -->
+  <div class="glass-toast" id="glass-toast" role="status" aria-live="polite">
+    <div class="toast-icon" id="toast-icon">
+      <i class="fa-solid fa-circle-info" aria-hidden="true"></i>
+    </div>
+    <div class="toast-body">
+      <div class="toast-title" id="toast-title">বিজ্ঞপ্তি</div>
+      <div class="toast-message" id="toast-message">বার্তা</div>
+    </div>
+    <button type="button" class="toast-close" id="toast-close" aria-label="বিজ্ঞপ্তি বন্ধ করুন">
+      <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+    </button>
+  </div>
+
+  <!-- Firebase Compat SDKs (Real-Time Sync) -->
+  <script src="https://www.gstatic.com/firebasejs/13.4.0/firebase-app-compat.js" crossorigin="anonymous"></script>
+  <script src="https://www.gstatic.com/firebasejs/13.4.0/firebase-database-compat.js" crossorigin="anonymous"></script>
+
+  <!-- GSAP & ScrollTrigger CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+  <script>
+    /* ========================================================================
+       FIREBASE REALTIME DATABASE CONFIGURATION
+       (Admin.html-এর সাথে একই Firebase প্রোজেক্ট কনফিগারেশন)
+       ======================================================================== */
+    const firebaseConfig = {
+      apiKey: "AIzaSyB2iIG0iysHum1sCCmUFr6xm6TEuvxIJ7E",
+      authDomain: "zhaapfood-d6644.firebaseapp.com",
+      databaseURL: "https://zhaapfood-d6644-default-rtdb.asia-southeast1.firebasedatabase.app",
+      projectId: "zhaapfood-d6644",
+      storageBucket: "zhaapfood-d6644.firebasestorage.app",
+      messagingSenderId: "774040713911",
+      appId: "1:774040713911:web:286fcdce21ecd6f2582b32"
+    };
+
+    const RESTAURANT_APK_DOWNLOAD_URL = "YOUR GITHUB RAW LINK HERE";
+
+    (function () {
+      "use strict";
+
+      const APP_PACKAGES = {
+        restaurant: {
+          name: "Zhaap Food Restaurant",
+          fileName: "Zhaap-Food-Restaurant.apk",
+          url: RESTAURANT_APK_DOWNLOAD_URL,
+          enabled: true,
+          version: "v1.0.0",
+          size: "21 MB"
+        }
+      };
+
+      const prefersReducedMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+      /* ১. বাংলা সংখ্যায় বছর ও লোগো ফলব্যাক */
+      const toBengaliDigits = (num) => String(num).replace(/\d/g, (d) => "০১২৩৪৫৬৭৮৯"[d]);
+      const yearEl = document.getElementById("current-year");
+      if (yearEl) {
+        yearEl.textContent = toBengaliDigits(new Date().getFullYear());
+      }
+
+      document.querySelectorAll(".brand-logo-img").forEach((img) => {
+        img.addEventListener("error", function () {
+          this.style.display = "none";
+          const fallback = this.parentElement ? this.parentElement.querySelector(".brand-icon-fallback") : null;
+          if (fallback) fallback.style.display = "block";
+        });
+      });
+
+      /* ২. খাবারের ছবির নিরাপদ ফলব্যাক */
+      const FALLBACK_FOOD_SVG =
+        "data:image/svg+xml;charset=UTF-8," +
+        encodeURIComponent(
+          '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">' +
+          '<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1">' +
+          '<stop offset="0%" stop-color="#1e293b"/>' +
+          '<stop offset="55%" stop-color="#0f172a"/>' +
+          '<stop offset="100%" stop-color="#1e1b4b"/>' +
+          '</linearGradient></defs>' +
+          '<rect width="800" height="600" fill="url(#g)"/>' +
+          '<circle cx="400" cy="275" r="110" fill="rgba(56,189,248,0.22)" stroke="rgba(255,255,255,0.28)" stroke-width="2"/>' +
+          '<text x="400" y="290" text-anchor="middle" fill="#ffffff" font-family="sans-serif" font-size="30" font-weight="700">Zhaap Food Restaurant</text>' +
+          '<text x="400" y="335" text-anchor="middle" fill="rgba(255,255,255,0.65)" font-family="sans-serif" font-size="18">সুস্বাদু খাবারের প্রদর্শনী</text>' +
+          '</svg>'
+        );
+
+      document.querySelectorAll(".js-food-img").forEach((img) => {
+        img.addEventListener("error", function () {
+          if (this.dataset.fallbackApplied) return;
+          this.dataset.fallbackApplied = "true";
+          this.src = FALLBACK_FOOD_SVG;
+        });
+      });
+
+      /* ৩. নোটিফিকেশন টোস্ট */
+      const toastEl = document.getElementById("glass-toast");
+      const toastIcon = document.getElementById("toast-icon");
+      const toastTitle = document.getElementById("toast-title");
+      const toastMessage = document.getElementById("toast-message");
+      const toastClose = document.getElementById("toast-close");
+      let toastTimer = null;
+
+      function showToast({ title, message, type = "info", duration = 5200 }) {
+        if (!toastEl) return;
+        clearTimeout(toastTimer);
+
+        toastEl.classList.remove("is-success");
+        if (type === "success") {
+          toastEl.classList.add("is-success");
+          toastIcon.innerHTML = '<i class="fa-solid fa-circle-check" aria-hidden="true"></i>';
+        } else {
+          toastIcon.innerHTML = '<i class="fa-solid fa-circle-exclamation" aria-hidden="true"></i>';
+        }
+
+        toastTitle.textContent = title;
+        toastMessage.textContent = message;
+        toastEl.classList.add("is-visible");
+
+        toastTimer = setTimeout(() => {
+          toastEl.classList.remove("is-visible");
+        }, duration);
+      }
+
+      if (toastClose) {
+        toastClose.addEventListener("click", () => {
+          clearTimeout(toastTimer);
+          toastEl.classList.remove("is-visible");
+        });
+      }
+
+      /* ৪. Firebase রিয়েল-টাইম সংযোগ ও লাইভ নিয়ন্ত্রণ */
+      let rtdb = null;
+      let noticeDismissed = false;
+
+      function isFirebaseConfigured(cfg) {
+        return (
+          cfg &&
+          typeof cfg.apiKey === "string" &&
+          cfg.apiKey.trim() !== "" &&
+          !cfg.apiKey.includes("YOUR_") &&
+          typeof cfg.databaseURL === "string" &&
+          cfg.databaseURL.trim() !== "" &&
+          !cfg.databaseURL.includes("YOUR_")
+        );
+      }
+
+      const maintenanceOverlay = document.getElementById("maintenance-overlay");
+      const maintenanceTitleEl = document.getElementById("maintenance-title");
+      const maintenanceMsgEl = document.getElementById("maintenance-msg");
+      const noticeWrap = document.getElementById("live-notice-wrap");
+      const noticeTextEl = document.getElementById("live-notice-text");
+      const noticeCloseBtn = document.getElementById("live-notice-close");
+      const heroTaglineEl = document.getElementById("hero-tagline");
+
+      if (noticeCloseBtn) {
+        noticeCloseBtn.addEventListener("click", () => {
+          noticeDismissed = true;
+          if (noticeWrap) noticeWrap.classList.remove("is-visible");
+        });
+      }
+
+      function applyRealtimeState(data) {
+        if (!data || typeof data !== "object") return;
+
+        const site = data.site || {};
+
+        const isOffline = Boolean(site.isOffline);
+        if (maintenanceOverlay) {
+          maintenanceOverlay.classList.toggle("is-active", isOffline);
+          document.body.classList.toggle("is-maintenance", isOffline);
+        }
+        if (site.maintenanceTitle && maintenanceTitleEl) {
+          maintenanceTitleEl.textContent = site.maintenanceTitle;
+        }
+        if (site.maintenanceMessage && maintenanceMsgEl) {
+          maintenanceMsgEl.textContent = site.maintenanceMessage;
+        }
+
+        if (noticeWrap && noticeTextEl) {
+          const showNotice = Boolean(site.announcementEnabled) && Boolean(site.announcementText && site.announcementText.trim());
+          if (showNotice && !noticeDismissed) {
+            noticeTextEl.textContent = site.announcementText.trim();
+            noticeWrap.classList.add("is-visible");
+          } else {
+            noticeWrap.classList.remove("is-visible");
+          }
+        }
+
+        if (site.heroTagline && site.heroTagline.trim() && heroTaglineEl) {
+          heroTaglineEl.textContent = site.heroTagline.trim();
+        }
+
+        const appsData = data.apps || {};
+        const key = "restaurant";
+        const remoteApp = appsData[key] || {};
+        const pkg = APP_PACKAGES[key];
+
+        if (typeof remoteApp.downloadUrl === "string") {
+          pkg.url = remoteApp.downloadUrl.trim();
+        }
+        if (typeof remoteApp.enabled === "boolean") {
+          pkg.enabled = remoteApp.enabled;
+        }
+        if (typeof remoteApp.version === "string" && remoteApp.version.trim()) {
+          pkg.version = remoteApp.version.trim();
+        }
+        if (typeof remoteApp.size === "string" && remoteApp.size.trim()) {
+          pkg.size = remoteApp.size.trim();
+        }
+
+        document.querySelectorAll(`.js-app-version[data-app="${key}"]`).forEach((el) => {
+          el.textContent = pkg.version;
+        });
+        document.querySelectorAll(`.js-app-size[data-app="${key}"]`).forEach((el) => {
+          el.textContent = pkg.size;
+        });
+        if (typeof remoteApp.note === "string" && remoteApp.note.trim()) {
+          document.querySelectorAll(`.js-app-note[data-app="${key}"]`).forEach((el) => {
+            el.textContent = remoteApp.note.trim();
+          });
+        }
+
+        document.querySelectorAll(`.js-apk-download[data-app="${key}"]`).forEach((btn) => {
+          btn.classList.toggle("is-paused", !pkg.enabled);
+          const labelEl = btn.querySelector(".js-btn-label");
+          if (labelEl) {
+            labelEl.textContent = pkg.enabled ? "ডাউনলোড APK" : "সাময়িকভাবে বন্ধ";
+          }
+        });
+      }
+
+      if (window.firebase && isFirebaseConfigured(firebaseConfig)) {
+        try {
+          if (!firebase.apps.length) {
+            firebase.initializeApp(firebaseConfig);
+          }
+          rtdb = firebase.database();
+          rtdb.ref("zhaap_control").on("value", (snapshot) => {
+            const val = snapshot.val();
+            if (val) applyRealtimeState(val);
+          });
+        } catch (err) {
+          // নিরাপদ ফলব্যাক
+        }
+      }
+
+      /* ৫. Restaurant অ্যাপের সরাসরি APK ডাউনলোড হ্যান্ডলার */
+      function isValidApkUrl(url) {
+        if (!url || typeof url !== "string") return false;
+        const cleaned = url.trim();
+        if (!cleaned || cleaned === "YOUR GITHUB RAW LINK HERE") return false;
+        try {
+          const parsed = new URL(cleaned, window.location.href);
+          return parsed.protocol === "http:" || parsed.protocol === "https:";
+        } catch (e) {
+          return false;
+        }
+      }
+
+      function triggerDirectDownload(url, fileName) {
+        const anchor = document.createElement("a");
+        anchor.href = url;
+        anchor.setAttribute("download", fileName || "Zhaap-Food-Restaurant.apk");
+        anchor.rel = "noopener";
+        anchor.style.display = "none";
+        document.body.appendChild(anchor);
+        anchor.click();
+        document.body.removeChild(anchor);
+      }
+
+      function recordDownloadClick(appKey) {
+        if (!rtdb) return;
+        try {
+          rtdb.ref(`zhaap_control/apps/${appKey}/clicks`).set(firebase.database.ServerValue.increment(1));
+        } catch (e) {}
+      }
+
+      function handleApkDownloadClick(button) {
+        const appKey = "restaurant";
+        const pkg = APP_PACKAGES[appKey];
+
+        if (!pkg.enabled) {
+          showToast({
+            title: `${pkg.name} সাময়িকভাবে বন্ধ রয়েছে`,
+            message: `${pkg.name} অ্যাপের ডাউনলোড এখন সাময়িকভাবে বন্ধ রাখা হয়েছে। অনুগ্রহ করে কিছুক্ষণ পর চেষ্টা করুন।`,
+            type: "info",
+            duration: 5200
+          });
+          return;
+        }
+
+        if (!isValidApkUrl(pkg.url)) {
+          showToast({
+            title: `${pkg.name} ডাউনলোড লিংক এখনো যুক্ত করা হয়নি`,
+            message: `${pkg.name} অ্যাপের ডাউনলোড ফাইল এখনো সংযুক্ত করা হয়নি। অনুগ্রহ করে পরে আবার চেষ্টা করুন।`,
+            type: "info",
+            duration: 5600
+          });
+          return;
+        }
+
+        const originalHTML = button.innerHTML;
+        button.classList.add("is-downloading");
+        button.innerHTML = '<i class="fa-solid fa-spinner fa-spin" aria-hidden="true"></i><span>ডাউনলোড শুরু হচ্ছে...</span>';
+
+        recordDownloadClick(appKey);
+        triggerDirectDownload(pkg.url.trim(), pkg.fileName);
+
+        showToast({
+          title: `${pkg.name} ডাউনলোড শুরু হয়েছে`,
+          message: `আপনার অ্যান্ড্রয়েড ফোনে ${pkg.name} APK ফাইলটি ডাউনলোড হচ্ছে। অনুগ্রহ করে ডাউনলোড তালিকা দেখুন।`,
+          type: "success",
+          duration: 5000
+        });
+
+        setTimeout(() => {
+          button.classList.remove("is-downloading");
+          button.innerHTML = originalHTML;
+        }, 1600);
+      }
+
+      document.querySelectorAll(".js-apk-download").forEach((btn) => {
+        btn.addEventListener("click", function () {
+          handleApkDownloadClick(this);
+        });
+      });
+
+      /* ৬. ল্যাগ-মুক্ত স্ক্রল ও মোবাইল নেভিগেশন ড্রয়ার */
+      const glassNav = document.getElementById("glass-nav");
+      const mobileMenuBtn = document.getElementById("mobile-menu-btn");
+      const mobileDrawer = document.getElementById("mobile-drawer");
+      const navLinks = document.querySelectorAll(".nav-link, .mobile-nav-link");
+      const trackedSections = Array.from(document.querySelectorAll("section[id]"));
+      let scrollTicking = false;
+
+      function toggleMobileMenu(forceClose = false) {
+        if (!mobileDrawer || !mobileMenuBtn) return;
+        const willOpen = forceClose ? false : !mobileDrawer.classList.contains("is-open");
+        mobileDrawer.classList.toggle("is-open", willOpen);
+        mobileMenuBtn.setAttribute("aria-expanded", String(willOpen));
+        mobileMenuBtn.innerHTML = willOpen
+          ? '<i class="fa-solid fa-xmark" aria-hidden="true"></i>'
+          : '<i class="fa-solid fa-bars" aria-hidden="true"></i>';
+      }
+
+      if (mobileMenuBtn) {
+        mobileMenuBtn.addEventListener("click", () => toggleMobileMenu());
+      }
+
+      document.querySelectorAll(".mobile-nav-link").forEach((link) => {
+        link.addEventListener("click", () => toggleMobileMenu(true));
+      });
+
+      document.addEventListener("click", (e) => {
+        if (
+          mobileDrawer &&
+          mobileDrawer.classList.contains("is-open") &&
+          !mobileDrawer.contains(e.target) &&
+          mobileMenuBtn &&
+          !mobileMenuBtn.contains(e.target)
+        ) {
+          toggleMobileMenu(true);
+        }
+      });
+
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape" && mobileDrawer && mobileDrawer.classList.contains("is-open")) {
+          toggleMobileMenu(true);
+        }
+      });
+
+      function updateScrollNavigation() {
+        const scrollY = window.scrollY || window.pageYOffset;
+        if (glassNav) {
+          glassNav.classList.toggle("scrolled", scrollY > 30);
+        }
+
+        let currentId = "hero";
+        const offset = 190;
+        for (let i = 0; i < trackedSections.length; i++) {
+          if (scrollY >= trackedSections[i].offsetTop - offset) {
+            currentId = trackedSections[i].id;
+          }
+        }
+
+        navLinks.forEach((link) => {
+          link.classList.toggle("active", link.dataset.section === currentId);
+        });
+
+        scrollTicking = false;
+      }
+
+      window.addEventListener(
+        "scroll",
+        () => {
+          if (!scrollTicking) {
+            window.requestAnimationFrame(updateScrollNavigation);
+            scrollTicking = true;
+          }
+        },
+        { passive: true }
+      );
+      updateScrollNavigation();
+
+      /* ৭. ইন্টারঅ্যাক্টিভ মেনু প্রদর্শনী ক্যারোসেল */
+      const showcaseSlides = [
+        {
+          image: "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=80",
+          phoneImage: "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=680&q=80",
+          alt: "Zhaap Food Restaurant প্রদর্শনীতে সিগনেচার গ্রিল্ড বার্গার",
+          tag: "সিগনেচার পদ",
+          stageTitle: "স্মোকড গ্রিল্ড বার্গারের অতুলনীয় স্বাদ",
+          stageDesc: "নরম বানের ভেতর রসালো প্যাটি, গলানো চিজ ও সতেজ উপাদানের নিখুঁত মেলবন্ধন—গ্রাহকের নজর কাড়ে মুহূর্তেই।",
+          phoneTitle: "স্মোকড ব্রায়োশ বার্গার",
+          phoneSub: "চার-গ্রিল্ড প্যাটি, ক্যারামেলাইজড পেঁয়াজ ও মেল্টেড চিজের দারুণ স্বাদ।",
+          tags: ["সিগনেচার", "স্টক চালু"]
+        },
+        {
+          image: "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=900&q=80",
+          phoneImage: "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=680&q=80",
+          alt: "কাঠের চুলায় তৈরি সতেজ বেসিল ও মোৎজারেলা পিজ্জা",
+          tag: "ওভেন-বেকড",
+          stageTitle: "মচমচে ক্রাস্ট ও তাজা পিজ্জার সম্ভার",
+          stageDesc: "মোৎজারেলা চিজ, টাটকা টমেটো সস আর বেসিল পাতার সুবাসে ভরা গরম গরম পিজ্জা আপনার মেনুতে যুক্ত করুন সহজেই।",
+          phoneTitle: "স্টোন-বেকড মার্গেরিটা",
+          phoneSub: "টাটকা টমেটো সস, ফ্রেশ মোৎজারেলা ও বাগানের সতেজ বেসিল পাতায় তৈরি।",
+          tags: ["গরম ও মচমচে", "জনপ্রিয়"]
+        },
+        {
+          image: "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80",
+          phoneImage: "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=680&q=80",
+          alt: "আগুনে ঝলসানো মশলাদার গ্রিল্ড স্কিউয়ার্স প্ল্যাটার",
+          tag: "ফ্লেম গ্রিল",
+          stageTitle: "ধোঁয়াটে গ্রিল প্ল্যাটার ও মশলার জাদু",
+          stageDesc: "খাঁটি মশলায় তৈরি কাবাব ও গ্রিলড মাংসের পদ সুন্দর ছবি ও বিবরণসহ সাজিয়ে রাখুন রেস্তোরাঁ অ্যাপে।",
+          phoneTitle: "চারকোল স্পাইস স্কিউয়ার্স",
+          phoneSub: "বিশেষ মশলায় ম্যারিনেট করা কাবাব সাথে পোড়া মরিচ ও হার্ব সস।",
+          tags: ["কয়লার আঁচ", "স্টক চালু"]
+        },
+        {
+          image: "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=900&q=80",
+          phoneImage: "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=680&q=80",
+          alt: "সতেজ সবুজ শাকসবজি ও অ্যাভোকাডো দিয়ে তৈরি পুষ্টিকর বোল",
+          tag: "স্বাস্থ্যকর",
+          stageTitle: "টাটকা সবজি ও পুষ্টিকর খাবারের সংগ্রহ",
+          stageDesc: "হালকা, সতেজ এবং পুষ্টিগুণে ভরপুর সালাদ ও বোল মিলগুলো ক্যাটাগরি অনুযায়ী আলাদা করে উপস্থাপন করুন।",
+          phoneTitle: "হার্ভেস্ট অ্যাভোকাডো বোল",
+          phoneSub: "তাজা সবুজ শাকসবজি, রোস্টেড শস্য ও লেবুর সতেজ স্বাদ।",
+          tags: ["সতেজ খাবার", "হেলদি মেনু"]
+        }
+      ];
+
+      let activeSlideIdx = 0;
+      const stageImg = document.getElementById("showcase-stage-img");
+      const stageTag = document.getElementById("showcase-stage-tag");
+      const stageTitle = document.getElementById("showcase-stage-title");
+      const stageDesc = document.getElementById("showcase-stage-desc");
+      const phoneImg = document.getElementById("showcase-phone-img");
+      const phoneTitle = document.getElementById("showcase-phone-title");
+      const phoneSub = document.getElementById("showcase-phone-sub");
+      const phoneTags = document.getElementById("showcase-phone-tags");
+      const tabBtns = document.querySelectorAll(".showcase-tab-btn");
+      const prevBtn = document.getElementById("showcase-prev");
+      const nextBtn = document.getElementById("showcase-next");
+      const swipeArea = document.getElementById("showcase-swipe-area");
+
+      function renderShowcaseSlide(index) {
+        const nextIdx = (index + showcaseSlides.length) % showcaseSlides.length;
+        if (nextIdx === activeSlideIdx && stageImg && stageImg.src) return;
+        activeSlideIdx = nextIdx;
+        const slide = showcaseSlides[nextIdx];
+
+        tabBtns.forEach((btn, i) => {
+          const isCurrent = i === nextIdx;
+          btn.classList.toggle("active", isCurrent);
+          btn.setAttribute("aria-selected", String(isCurrent));
+        });
+
+        const swapContent = () => {
+          if (stageImg) {
+            stageImg.dataset.fallbackApplied = "";
+            stageImg.src = slide.image;
+            stageImg.alt = slide.alt;
+          }
+          if (stageTag) stageTag.textContent = slide.tag;
+          if (stageTitle) stageTitle.textContent = slide.stageTitle;
+          if (stageDesc) stageDesc.textContent = slide.stageDesc;
+
+          if (phoneImg) {
+            phoneImg.dataset.fallbackApplied = "";
+            phoneImg.src = slide.phoneImage;
+            phoneImg.alt = slide.alt;
+          }
+          if (phoneTitle) phoneTitle.textContent = slide.phoneTitle;
+          if (phoneSub) phoneSub.textContent = slide.phoneSub;
+          if (phoneTags) {
+            phoneTags.innerHTML = slide.tags.map((t) => `<span class="phone-tag">${t}</span>`).join("");
+          }
+        };
+
+        if (window.gsap && !prefersReducedMotion && stageImg) {
+          gsap.to([stageImg, phoneImg], {
+            opacity: 0.25,
+            duration: 0.16,
+            onComplete: () => {
+              swapContent();
+              gsap.to([stageImg, phoneImg], {
+                opacity: 1,
+                duration: 0.34,
+                ease: "power2.out"
+              });
+            }
+          });
+        } else {
+          swapContent();
+        }
+      }
+
+      tabBtns.forEach((btn) => {
+        btn.addEventListener("click", () => renderShowcaseSlide(Number(btn.dataset.slide)));
+      });
+
+      if (prevBtn) {
+        prevBtn.addEventListener("click", () => renderShowcaseSlide(activeSlideIdx - 1));
+      }
+
+      if (nextBtn) {
+        nextBtn.addEventListener("click", () => renderShowcaseSlide(activeSlideIdx + 1));
+      }
+
+      if (swipeArea) {
+        let touchStartX = 0;
+        swipeArea.addEventListener("touchstart", (e) => {
+          touchStartX = e.changedTouches[0].screenX;
+        }, { passive: true });
+        swipeArea.addEventListener("touchend", (e) => {
+          const diff = e.changedTouches[0].screenX - touchStartX;
+          if (Math.abs(diff) > 38) {
+            renderShowcaseSlide(diff < 0 ? activeSlideIdx + 1 : activeSlideIdx - 1);
+          }
+        }, { passive: true });
+      }
+
+      /* ৮. দ্রুত ও হালকা GSAP এন্ট্রান্স ও ScrollTrigger অ্যানিমেশন */
+      const loaderEl = document.getElementById("app-loader");
+      function hideLoader() {
+        if (loaderEl) loaderEl.classList.add("is-hidden");
+      }
+
+      function initAnimations() {
+        if (!window.gsap || prefersReducedMotion) {
+          hideLoader();
+          return;
+        }
+
+        if (window.ScrollTrigger) {
+          gsap.registerPlugin(ScrollTrigger);
+        }
+
+        const isMobile = window.innerWidth <= 768;
+
+        gsap.timeline({
+          onStart: () => setTimeout(hideLoader, 160)
+        })
+          .from(".glass-nav", {
+            y: -20,
+            opacity: 0,
+            duration: 0.55,
+            ease: "power3.out",
+            clearProps: "transform,opacity"
+          })
+          .from(".hero-reveal", {
+            y: 22,
+            opacity: 0,
+            duration: 0.6,
+            stagger: 0.1,
+            ease: "power3.out",
+            clearProps: "transform,opacity"
+          }, "-=0.32")
+          .from(".hero-app-row", {
+            y: 14,
+            opacity: 0,
+            duration: 0.45,
+            stagger: 0.08,
+            ease: "power2.out",
+            clearProps: "transform,opacity"
+          }, "-=0.35")
+          .from(".floating-glass-card", {
+            y: 12,
+            opacity: 0,
+            duration: 0.5,
+            stagger: 0.08,
+            ease: "power2.out",
+            clearProps: "transform,opacity"
+          }, "-=0.3");
+
+        if (window.ScrollTrigger) {
+          gsap.utils.toArray(".gs-reveal").forEach((el) => {
+            gsap.from(el, {
+              y: isMobile ? 18 : 26,
+              opacity: 0,
+              duration: 0.58,
+              ease: "power3.out",
+              clearProps: "transform,opacity",
+              scrollTrigger: {
+                trigger: el,
+                start: "top 90%",
+                once: true
+              }
+            });
+          });
+
+          gsap.from(".gs-feature", {
+            y: isMobile ? 18 : 24,
+            opacity: 0,
+            duration: 0.52,
+            stagger: 0.07,
+            ease: "power3.out",
+            clearProps: "transform,opacity",
+            scrollTrigger: {
+              trigger: ".features-grid",
+              start: "top 88%",
+              once: true
+            }
+          });
+
+          gsap.from(".gs-download-card", {
+            y: isMobile ? 18 : 26,
+            opacity: 0,
+            duration: 0.55,
+            stagger: 0.09,
+            ease: "power3.out",
+            clearProps: "transform,opacity",
+            scrollTrigger: {
+              trigger: ".download-apps-grid",
+              start: "top 88%",
+              once: true
+            }
+          });
+        }
+      }
+
+      if (document.readyState === "complete") {
+        initAnimations();
+      } else {
+        window.addEventListener("load", initAnimations);
+        setTimeout(hideLoader, 1800);
+      }
+    })();
+  </script>
+</body>
+</html>
